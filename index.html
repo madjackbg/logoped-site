@@ -356,6 +356,34 @@ dialog.policy::backdrop{background:rgba(18,32,25,.6)}
 .snow-toggle:hover{background:var(--green-100)}
 .snow-toggle[aria-pressed="false"]{opacity:.6}
 @media (prefers-reduced-motion:reduce){#snow,.snow-toggle{display:none}}
+
+/* QUALIFICATIONS – сертификати в дизайна на основния сайт */
+.credentials-section{position:relative;overflow:hidden;background:var(--forest);color:var(--cream);padding:clamp(76px,9vw,120px) 0}
+.credentials-section::before{content:"";position:absolute;left:-150px;top:8%;width:420px;height:420px;border-radius:50%;background:rgba(168,190,157,.07);pointer-events:none}
+.credentials-section .dev-top{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(30px,5vw,76px);align-items:center;position:relative;z-index:1;margin-bottom:clamp(38px,6vw,64px)}
+.credentials-section .eyebrow{color:var(--green-300)}
+.credentials-section h2{color:var(--cream)}
+.credentials-section h2 em{color:var(--pink);font-style:italic}
+.credentials-section .lead{color:var(--green-200)}
+.credentials-section .small{font-size:.9rem;color:var(--green-300);margin-top:1rem}
+.credentials-section .zoomable{display:block;width:100%;position:relative;overflow:hidden;border:1px solid rgba(220,235,215,.22);border-radius:var(--radius);background:rgba(255,253,249,.07);box-shadow:0 24px 60px -28px rgba(0,0,0,.5);cursor:zoom-in;padding:0}
+.credentials-section .zoomable img{display:block;width:100%;height:auto;max-height:520px;object-fit:contain}
+.credentials-section .zoom-hint{position:absolute;right:14px;bottom:14px;display:inline-flex;align-items:center;gap:7px;padding:9px 13px;border-radius:30px;background:rgba(255,253,249,.94);color:var(--forest);font-size:.78rem;font-weight:700}
+.credentials-section .quals{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:17px;position:relative;z-index:1;align-items:stretch}
+.credentials-section .qual{min-width:0;padding:23px 23px;border-radius:var(--radius);background:rgba(255,253,249,.065);border:1px solid rgba(210,226,203,.18);transition:background .3s,transform .3s}
+.credentials-section .qual:hover{background:rgba(255,253,249,.11);transform:translateY(-4px)}
+.credentials-section .qual .qd{display:block;font-size:.7rem;font-weight:700;letter-spacing:.11em;text-transform:uppercase;color:var(--pink);margin-bottom:10px}
+.credentials-section .qual h3{color:var(--cream);font-size:1.28rem;line-height:1.2;margin-bottom:.45em}
+.credentials-section .qual p{margin:0;font-size:.91rem;line-height:1.6;color:var(--green-200)}
+.credentials-section .qual.hl{background:var(--pink);border-color:transparent}
+.credentials-section .qual.hl .qd{color:#684b50}
+.credentials-section .qual.hl h3{color:var(--forest)}
+.credentials-section .qual.hl p{color:#344b3d}
+.credentials-section .qual-fig{margin:0;grid-row:span 2;align-self:start}
+.credentials-section .qual-fig .cap{margin:11px 4px 0;font-size:.84rem;color:var(--green-300)}
+@media(max-width:980px){.credentials-section .dev-top{grid-template-columns:1fr}.credentials-section .quals{grid-template-columns:repeat(2,minmax(0,1fr))}.credentials-section .qual-fig{grid-row:auto}}
+@media(max-width:620px){.credentials-section .quals{grid-template-columns:1fr}.credentials-section .qual{padding:21px}.credentials-section .dev-top{gap:24px}}
+
 </style>
 </head>
 <body>
@@ -398,6 +426,7 @@ dialog.policy::backdrop{background:rgba(18,32,25,.6)}
         <li><a href="#za-kabineta">За кабинета</a></li>
         <li><a href="#uslugi">Услуги</a></li>
         <li><a href="#za-roditeli">За родители</a></li>
+        <li><a href="#razvitie">Квалификация</a></li>
         <li><a href="#galeria">Галерия</a></li>
         <li><a href="#kontakti">Контакти</a></li>
         <li class="menu-cta"><a href="#kontakti">Запази час</a></li>
@@ -614,18 +643,42 @@ dialog.policy::backdrop{background:rgba(18,32,25,.6)}
   </div>
 </section>
 
-<!-- PROFESSIONAL DEVELOPMENT -->
-<section class="dev" id="razvitie">
-  <div class="wrap dev-grid">
-    <div>
-      <span class="eyebrow reveal">Професионално развитие</span>
-      <h2 class="reveal">Постоянно развитие. По-добра подкрепа.</h2>
-      <p class="lead reveal">В профила на кабинета във Facebook се споделя информация за професионални обучения, с които специалистът надгражда знанията си в работата с деца.</p>
-      <p class="small reveal">Подробности за обучения, дати и сертификати ще бъдат добавени, когато бъдат потвърдени от специалиста.</p>
+<!-- QUALIFICATION AND PROFESSIONAL DEVELOPMENT -->
+<section class="dev credentials-section" id="razvitie">
+  
+  <div class="wrap">
+    <div class="dev-top">
+      <div>
+        <span class="eyebrow reveal">Квалификация и професионално развитие</span>
+        <h2 class="reveal">Постоянно развитие. <em>По-добра подкрепа.</em></h2>
+        <p class="lead reveal">В кабинета са изложени дипломи за висше образование и сертификати от обучения и конференции в областта на логопедията, дислексията, невропсихологията и работата с деца.</p>
+        <p class="small reveal">Снимката е от стената в кабинета. Натиснете върху нея, за да я разгледате в пълен размер. Подробности за специалностите на дипломите могат да бъдат добавени, когато бъдат потвърдени.</p>
+      </div>
+      <button class="zoomable rv-img reveal" type="button" data-lightbox data-cap="Дипломи и сертификати в кабинета" aria-label="Увеличи снимката с дипломите и сертификатите в кабинета">
+        <img src="sertifikati-kabinet.jpg" width="2048" height="1365" loading="lazy" decoding="async" alt="Стена в кабинета с рамкирани дипломи за висше образование и сертификати за участие в обучения и конференции">
+        <span class="zoom-hint"><svg class="i"><use href="#i-zoom"/></svg>Увеличи</span>
+      </button>
     </div>
-    <div class="dev-list">
-      <div class="dev-item reveal"><svg class="i"><use href="#i-book"/></svg><div><h3>Beyond the Surface of Behavior</h3><p>Професионално обучение, за което има публикация в страницата на кабинета.</p></div></div>
-      <div class="dev-item reveal" style="--d:.08s"><svg class="i"><use href="#i-spark"/></svg><div><h3>Обучение на ABA Bloom</h3><p>Обучение, организирано от ABA Bloom, споменато в публикациите на кабинета.</p></div></div>
+
+    <div class="quals">
+      <figure class="qual-fig reveal" style="margin:0">
+        <button class="zoomable rv-img" type="button" data-lightbox data-cap="Сертификат – Детска невропсихология, Модул 6 (21–22 ноември 2026 г., 16 часа)" aria-label="Увеличи сертификата за обучение по детска невропсихология">
+          <img src="sertifikat-nevropsihologia.jpg" width="1331" height="1182" loading="lazy" decoding="async" alt="Сертификат за участие в обучение „Детска невропсихология“, Модул 6, 21–22 ноември 2026 г., 16 часа, до учебник „Невропсихология“">
+          <span class="zoom-hint"><svg class="i"><use href="#i-zoom"/></svg>Увеличи</span>
+        </button>
+        <figcaption class="cap">Най-новият сертификат – ноември 2026 г.</figcaption>
+      </figure>
+      <article class="qual hl reveal"><span class="qd">Висше образование</span><h3>Две дипломи за висше образование</h3><p>Дипломите са изложени в кабинета (виж снимката горе).</p></article>
+      <article class="qual reveal" style="--d:.06s"><span class="qd">21–22 ноември 2026 · 16 часа</span><h3>Детска невропсихология – Модул 6</h3><p>Заекване на развитието: етиология, патофизиология, диагностика и терапия (невропсихологична перспектива). Сертификат от КА Актив ЕООД и проф. д-р Иванка Асенова.</p></article>
+      <article class="qual reveal"><span class="qd">27 юни 2026</span><h3>Дислексия – разбиране, развитие, потенциал</h3><p>Сертификат за участие в обучение.</p></article>
+      <article class="qual reveal" style="--d:.06s"><span class="qd">16 май 2026</span><h3>Dyslexia – From Prognosis to Treatment</h3><p>Отворен уебинар на Dyslexia Centers за теста и метода на Павлидис (Pavlidis Test &amp; Method). Certificate of Attendance.</p></article>
+      <article class="qual reveal"><span class="qd">20–21 март 2026</span><h3>Конференция „Приложна логопедия“</h3><p>Удостоверение за участие в работата на конференцията Логопедия+ 2026.</p></article>
+      <article class="qual reveal" style="--d:.06s"><span class="qd">Сертификати за участие</span><h3>Ефективна логопедична подкрепа при неговорещи деца</h3><p>Практически подходи, стратегии и методи за работа с неговорещи деца.</p></article>
+      <article class="qual reveal"><span class="qd">Теоретико-практически курс</span><h3>Рано ортодонтско лечение и миофункционална терапия</h3><p>Сертификат, издаден от д-р Иван Горялов.</p></article>
+      <article class="qual reveal" style="--d:.06s"><span class="qd">Конференция</span><h3>Игровият подход в детската градина и началното образование</h3><p>Сертификат от WitKid и Академия за родители, гр. София.</p></article>
+      <article class="qual reveal"><span class="qd">Онлайн обучение · 2 часа</span><h3>Късно проговарящото дете</h3><p>Сертификат от Логопедичен център „Логознайко“.</p></article>
+      <article class="qual reveal" style="--d:.06s"><span class="qd">Споделено във Facebook</span><h3>Beyond the Surface of Behavior</h3><p>Професионално обучение, за което има публикация в страницата на кабинета.</p></article>
+      <article class="qual reveal"><span class="qd">Споделено във Facebook</span><h3>Обучение на ABA Bloom</h3><p>Обучение, организирано от ABA Bloom, споменато в публикациите на кабинета.</p></article>
     </div>
   </div>
 </section>
@@ -731,6 +784,7 @@ dialog.policy::backdrop{background:rgba(18,32,25,.6)}
           <li><a href="#za-kabineta">За кабинета</a></li>
           <li><a href="#uslugi">Услуги</a></li>
           <li><a href="#za-roditeli">За родители</a></li>
+          <li><a href="#razvitie">Квалификация</a></li>
           <li><a href="#galeria">Галерия</a></li>
           <li><a href="#kontakti">Контакти</a></li>
         </ul>
@@ -827,7 +881,7 @@ dialog.policy::backdrop{background:rgba(18,32,25,.6)}
   if('IntersectionObserver' in window){
     var links={};
     $$('.menu a[href^="#"]').forEach(function(a){links[a.getAttribute('href').slice(1)]=a});
-    var secs=['nachalo','za-kabineta','uslugi','za-roditeli','galeria','kontakti'].map(function(id){return d.getElementById(id)}).filter(Boolean);
+    var secs=['nachalo','za-kabineta','uslugi','za-roditeli','razvitie','galeria','kontakti'].map(function(id){return d.getElementById(id)}).filter(Boolean);
     var so=new IntersectionObserver(function(es){
       es.forEach(function(e){
         if(e.isIntersecting){
