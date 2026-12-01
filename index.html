@@ -357,32 +357,60 @@ dialog.policy::backdrop{background:rgba(18,32,25,.6)}
 .snow-toggle[aria-pressed="false"]{opacity:.6}
 @media (prefers-reduced-motion:reduce){#snow,.snow-toggle{display:none}}
 
-/* QUALIFICATIONS – сертификати в дизайна на основния сайт */
-.credentials-section{position:relative;overflow:hidden;background:var(--forest);color:var(--cream);padding:clamp(76px,9vw,120px) 0}
-.credentials-section::before{content:"";position:absolute;left:-150px;top:8%;width:420px;height:420px;border-radius:50%;background:rgba(168,190,157,.07);pointer-events:none}
-.credentials-section .dev-top{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(30px,5vw,76px);align-items:center;position:relative;z-index:1;margin-bottom:clamp(38px,6vw,64px)}
-.credentials-section .eyebrow{color:var(--green-300)}
-.credentials-section h2{color:var(--cream)}
-.credentials-section h2 em{color:var(--pink);font-style:italic}
-.credentials-section .lead{color:var(--green-200)}
-.credentials-section .small{font-size:.9rem;color:var(--green-300);margin-top:1rem}
-.credentials-section .zoomable{display:block;width:100%;position:relative;overflow:hidden;border:1px solid rgba(220,235,215,.22);border-radius:var(--radius);background:rgba(255,253,249,.07);box-shadow:0 24px 60px -28px rgba(0,0,0,.5);cursor:zoom-in;padding:0}
-.credentials-section .zoomable img{display:block;width:100%;height:auto;max-height:520px;object-fit:contain}
-.credentials-section .zoom-hint{position:absolute;right:14px;bottom:14px;display:inline-flex;align-items:center;gap:7px;padding:9px 13px;border-radius:30px;background:rgba(255,253,249,.94);color:var(--forest);font-size:.78rem;font-weight:700}
-.credentials-section .quals{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:17px;position:relative;z-index:1;align-items:stretch}
-.credentials-section .qual{min-width:0;padding:23px 23px;border-radius:var(--radius);background:rgba(255,253,249,.065);border:1px solid rgba(210,226,203,.18);transition:background .3s,transform .3s}
-.credentials-section .qual:hover{background:rgba(255,253,249,.11);transform:translateY(-4px)}
-.credentials-section .qual .qd{display:block;font-size:.7rem;font-weight:700;letter-spacing:.11em;text-transform:uppercase;color:var(--pink);margin-bottom:10px}
-.credentials-section .qual h3{color:var(--cream);font-size:1.28rem;line-height:1.2;margin-bottom:.45em}
-.credentials-section .qual p{margin:0;font-size:.91rem;line-height:1.6;color:var(--green-200)}
-.credentials-section .qual.hl{background:var(--pink);border-color:transparent}
-.credentials-section .qual.hl .qd{color:#684b50}
-.credentials-section .qual.hl h3{color:var(--forest)}
-.credentials-section .qual.hl p{color:#344b3d}
-.credentials-section .qual-fig{margin:0;grid-row:span 2;align-self:start}
-.credentials-section .qual-fig .cap{margin:11px 4px 0;font-size:.84rem;color:var(--green-300)}
-@media(max-width:980px){.credentials-section .dev-top{grid-template-columns:1fr}.credentials-section .quals{grid-template-columns:repeat(2,minmax(0,1fr))}.credentials-section .qual-fig{grid-row:auto}}
-@media(max-width:620px){.credentials-section .quals{grid-template-columns:1fr}.credentials-section .qual{padding:21px}.credentials-section .dev-top{gap:24px}}
+
+/* CONTRAST FIX: bright, readable qualification section */
+.credentials-section{
+  background:var(--cream)!important;
+  color:var(--forest)!important;
+  padding:clamp(72px,8vw,108px) 0!important;
+}
+.credentials-section::before{background:rgba(168,190,157,.12)!important}
+.credentials-section .eyebrow{color:var(--forest)!important}
+.credentials-section h2{color:var(--forest)!important}
+.credentials-section h2 em{color:#a64f70!important}
+.credentials-section .lead{color:#344b3d!important}
+.credentials-section .small{color:#4d6252!important}
+.credentials-section .dev-top{margin-bottom:clamp(34px,5vw,58px)!important}
+.credentials-section .zoomable{
+  background:#fff!important;
+  border:1px solid #d8dfd3!important;
+  box-shadow:0 12px 32px rgba(34,58,43,.12)!important;
+}
+.credentials-section .zoom-hint{
+  background:#fff!important;
+  color:#183d2d!important;
+  border:1px solid #d8dfd3!important;
+}
+.credentials-section .quals{gap:18px!important}
+.credentials-section .qual{
+  background:#fff!important;
+  border:1px solid #dce3d8!important;
+  box-shadow:0 8px 22px rgba(34,58,43,.075)!important;
+  padding:24px!important;
+}
+.credentials-section .qual:hover{
+  background:#fff!important;
+  border-color:#9caf96!important;
+  box-shadow:0 14px 28px rgba(34,58,43,.12)!important;
+}
+.credentials-section .qual .qd{color:#9b4968!important}
+.credentials-section .qual h3{color:#193d2d!important}
+.credentials-section .qual p{color:#405448!important}
+.credentials-section .qual.hl{
+  background:#f6e8ed!important;
+  border:1px solid #e6c6d1!important;
+}
+.credentials-section .qual.hl .qd{color:#87415b!important}
+.credentials-section .qual.hl h3{color:#193d2d!important}
+.credentials-section .qual.hl p{color:#405448!important}
+.credentials-section .qual-fig .cap{color:#405448!important}
+.credentials-section .qual h3{font-size:clamp(1.12rem,1.35vw,1.32rem)!important;line-height:1.35!important}
+.credentials-section .qual p{font-size:1rem!important;line-height:1.7!important}
+.credentials-section .qual .qd{font-size:.76rem!important}
+@media(max-width:620px){
+ .credentials-section .qual{padding:21px!important}
+ .credentials-section .qual p{font-size:.98rem!important}
+}
 
 </style>
 </head>
