@@ -2,29 +2,31 @@
 <html lang="bg">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Логопед Гоце Делчев – Логопедичен кабинет Зайде Велишав</title>
 <meta name="description" content="Логопедичен кабинет в Гоце Делчев: логопедична диагностика, консултиране и индивидуална терапия за деца и възрастни. Развитие на речта и комуникативните умения. Запазете час на 0892 064 516.">
-<meta name="theme-color" content="#30483B">
+<meta name="theme-color" content="#1f3a2e">
+<!-- КОНФИГУРАЦИЯ: задайте реалния адрес на сайта (напр. https://www.вашдомейн.bg/) -->
 <link rel="canonical" href="https://madjackbg.github.io/logoped-site/">
-<link rel="icon" type="image/png" href="assets/favicon.png">
-<link rel="apple-touch-icon" href="assets/favicon.png">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="favicon.png">
 
 <meta property="og:type" content="website">
 <meta property="og:locale" content="bg_BG">
 <meta property="og:site_name" content="Логопедичен кабинет – Зайде Велишав">
 <meta property="og:title" content="Логопедичен кабинет – Зайде Велишав | Гоце Делчев">
 <meta property="og:description" content="Логопедична диагностика, консултиране и индивидуална терапия за деца и възрастни в Гоце Делчев.">
-<meta property="og:image" content="https://madjackbg.github.io/logoped-site/assets/images/830511433_122094182175505957_1926199864997317766_n.jpg">
+<!-- КОНФИГУРАЦИЯ: след публикуване заменете с пълен адрес, напр. https://вашдомейн.bg/830511433_122094182175505957_1926199864997317766_n.jpg -->
+<meta property="og:image" content="https://madjackbg.github.io/logoped-site/830511433_122094182175505957_1926199864997317766_n.jpg">
 <meta property="og:image:width" content="1506">
 <meta property="og:image:height" content="2048">
-<meta name="twitter:image" content="https://madjackbg.github.io/logoped-site/assets/images/830511433_122094182175505957_1926199864997317766_n.jpg">
+<meta name="twitter:image" content="https://madjackbg.github.io/logoped-site/830511433_122094182175505957_1926199864997317766_n.jpg">
 <meta property="og:url" content="https://madjackbg.github.io/logoped-site/">
 <meta name="twitter:card" content="summary_large_image">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
 
 <script type="application/ld+json">
 {
@@ -34,7 +36,12 @@
   "description": "Логопедична диагностика, консултиране и индивидуална логопедична терапия за деца и възрастни.",
   "telephone": "+359892064516",
   "email": "logoped_zaidevelishav@abv.bg",
-  "address": { "@type": "PostalAddress", "streetAddress": "ул. Струма №4", "addressLocality": "Гоце Делчев", "addressCountry": "BG" },
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "ул. Струма №4",
+    "addressLocality": "Гоце Делчев",
+    "addressCountry": "BG"
+  },
   "openingHoursSpecification": [
     { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "09:00", "closes": "20:00" },
     { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "09:00", "closes": "17:00" }
@@ -45,514 +52,359 @@
 
 <style>
 :root{
-  --ivory:#FAF8F2;
-  --sage:#A8B9A0;
-  --forest:#30483B;
-  --blush:#EBDAD5;
-  --beige:#E9E1D4;
-  --paper:#FFFDF9;
-  --sage-soft:#DCE5D7;
-  --sage-deep:#6E8868;
-  --rose:#B9786F;
-  --ink:#30483B;
-  --ink-soft:#56695D;
-  --line:rgba(48,72,59,.14);
-  --radius:26px;
-  --shadow:0 24px 50px -28px rgba(48,72,59,.45);
-  --shadow-sm:0 10px 26px -16px rgba(48,72,59,.4);
-  --header-h:78px;
+  --green-50:#f4f8f2;
+  --green-100:#e6efe1;
+  --green-200:#d2e2cb;
+  --green-300:#b7cfae;
+  --green-500:#6f9568;
+  --green-700:#3f6147;
+  --ink:#1f3a2e;
+  --ink-soft:#44594d;
+  --cream:#fbf8f1;
+  --warm:#fffdf9;
+  --sand:#f1e9db;
+  --pink:#e8aea9;
+  --pink-soft:#f8e6e3;
+  --pink-deep:#b8615d;
+  --radius:22px;
+  --shadow:0 18px 40px -22px rgba(31,58,46,.35);
+  --shadow-sm:0 8px 22px -14px rgba(31,58,46,.35);
+  --header-h:76px;
   --serif:"Cormorant Garamond",Georgia,"Times New Roman",serif;
   --sans:"Manrope",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
-  --ease:cubic-bezier(.22,.7,.2,1);
 }
 *,*::before,*::after{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:calc(var(--header-h) + 8px);-webkit-text-size-adjust:100%}
-body{margin:0;font-family:var(--sans);font-size:17px;line-height:1.72;color:var(--ink-soft);background:var(--ivory);overflow-x:hidden;-webkit-font-smoothing:antialiased}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--header-h) + 12px);-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--sans);font-size:17px;line-height:1.7;color:var(--ink-soft);background:var(--cream);overflow-x:hidden}
 img{max-width:100%;height:auto;display:block}
 a{color:inherit}
-button{font:inherit}
-h1,h2,h3{font-family:var(--serif);color:var(--ink);line-height:1.06;margin:0 0 .5em;font-weight:600;letter-spacing:-.012em}
-h1{font-size:clamp(2.55rem,5.5vw,5rem);line-height:1.02}
-h2{font-size:clamp(2.1rem,4.4vw,3.5rem)}
-h3{font-size:1.65rem}
-h1 em,h2 em{font-style:italic;font-weight:500;color:var(--sage-deep)}
+h1,h2,h3{font-family:var(--serif);color:var(--ink);line-height:1.12;margin:0 0 .5em;font-weight:600}
+h1{font-size:clamp(2.6rem,6.2vw,4.7rem);letter-spacing:-.01em}
+h2{font-size:clamp(2rem,4.2vw,3.1rem)}
+h3{font-size:1.6rem}
 p{margin:0 0 1em}
-.wrap{width:min(1200px,100% - 40px);margin-inline:auto}
+svg.i{width:1.35em;height:1.35em;flex:none;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
 .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-.skip{position:absolute;left:12px;top:-60px;background:var(--forest);color:#fff;padding:10px 16px;border-radius:10px;z-index:400}
+.skip{position:absolute;left:12px;top:-60px;background:var(--ink);color:#fff;padding:10px 16px;border-radius:10px;z-index:200}
 .skip:focus{top:12px}
-:focus-visible{outline:3px solid var(--rose);outline-offset:3px;border-radius:8px}
-svg.i{width:1.4em;height:1.4em;flex:none;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
-svg.i .ac{fill:var(--blush);stroke:none}
+:focus-visible{outline:3px solid var(--pink-deep);outline-offset:3px;border-radius:6px}
 
-.eyebrow{display:inline-flex;align-items:center;gap:.7em;font-size:.76rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--sage-deep);margin-bottom:1.1rem}
-.eyebrow::before{content:"";width:34px;height:1px;background:var(--rose)}
-.lead{font-size:1.18rem;line-height:1.7}
-section{position:relative;padding:clamp(76px,10vw,140px) 0}
-.sec-head{max-width:720px;margin-bottom:clamp(34px,5vw,60px)}
+.eyebrow{display:inline-flex;align-items:center;gap:.6em;font-size:.78rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--green-700);margin-bottom:1rem}
+.eyebrow::before{content:"";width:28px;height:2px;background:var(--pink)}
+.lead{font-size:1.15rem;color:var(--ink-soft)}
+section{position:relative;padding:clamp(64px,9vw,120px) 0}
+.sec-head{max-width:720px;margin-bottom:clamp(32px,5vw,56px)}
 .sec-head.center{margin-inline:auto;text-align:center}
 .sec-head.center .eyebrow{justify-content:center}
 
-/* Organic section dividers */
-.wave{position:absolute;left:0;bottom:calc(100% - 1px);width:100%;height:clamp(34px,5.5vw,84px);color:var(--sec-bg);pointer-events:none;z-index:2}
-.wave svg{display:block;width:100%;height:100%}
-.wave path{fill:currentColor}
-
 /* Buttons */
-.btn{position:relative;display:inline-flex;align-items:center;justify-content:center;gap:.7em;min-height:52px;padding:.85em 1.8em;border-radius:999px;font:600 1rem/1 var(--sans);text-decoration:none;border:1.5px solid transparent;cursor:pointer;overflow:hidden;isolation:isolate;transition:transform .35s var(--ease),box-shadow .35s,color .3s,border-color .3s}
-.btn::before{content:"";position:absolute;inset:0;border-radius:inherit;z-index:-1;transform:translateY(101%);transition:transform .45s var(--ease)}
-.btn .arr{display:inline-block;transition:transform .35s var(--ease)}
-.btn:hover .arr{transform:translateX(5px)}
-.btn:hover{transform:translateY(-2px)}
-.btn:hover::before{transform:none}
-.btn-primary{background:var(--forest);color:var(--ivory);box-shadow:var(--shadow-sm)}
-.btn-primary::before{background:var(--sage-deep)}
-.btn-primary:hover{box-shadow:var(--shadow)}
-.btn-ghost{border-color:var(--forest);color:var(--forest)}
-.btn-ghost::before{background:var(--forest)}
-.btn-ghost:hover{color:var(--ivory)}
-.btn-soft{background:var(--sage-soft);color:var(--forest)}
-.btn-soft::before{background:var(--sage)}
-.btn-blush{background:var(--blush);color:var(--forest)}
-.btn-blush::before{background:#dfc6bf}
-.btn-light{background:var(--ivory);color:var(--forest)}
-.btn-light::before{background:var(--blush)}
-.btn-sm{min-height:46px;padding:.7em 1.4em;font-size:.95rem}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.6em;min-height:50px;padding:.8em 1.7em;border-radius:999px;font:600 1rem/1 var(--sans);text-decoration:none;border:2px solid transparent;cursor:pointer;transition:transform .25s ease,box-shadow .25s ease,background .25s ease,color .25s ease,border-color .25s ease}
+.btn-primary{background:var(--ink);color:var(--cream);box-shadow:var(--shadow-sm)}
+.btn-primary:hover{background:var(--green-700);transform:translateY(-2px);box-shadow:var(--shadow)}
+.btn-ghost{border-color:var(--ink);color:var(--ink);background:transparent}
+.btn-ghost:hover{background:var(--ink);color:var(--cream);transform:translateY(-2px)}
+.btn-soft{background:var(--green-100);color:var(--ink)}
+.btn-soft:hover{background:var(--green-200);transform:translateY(-2px)}
+.btn-pink{background:var(--pink-soft);color:var(--ink)}
+.btn-pink:hover{background:var(--pink);transform:translateY(-2px)}
+.btn-sm{min-height:44px;padding:.65em 1.3em;font-size:.95rem}
 
 /* Header */
-.site-header{position:sticky;top:0;z-index:150;background:rgba(250,248,242,.78);backdrop-filter:saturate(1.3) blur(16px);-webkit-backdrop-filter:saturate(1.3) blur(16px);border-bottom:1px solid transparent;transition:border-color .3s,background .3s,box-shadow .3s}
-.site-header.scrolled{border-color:var(--line);background:rgba(250,248,242,.95);box-shadow:0 12px 30px -24px rgba(48,72,59,.5)}
+.site-header{position:sticky;top:0;z-index:100;background:rgba(251,248,241,.86);backdrop-filter:saturate(1.4) blur(14px);-webkit-backdrop-filter:saturate(1.4) blur(14px);border-bottom:1px solid transparent;transition:border-color .3s,box-shadow .3s,background .3s}
+.site-header.scrolled{border-color:rgba(31,58,46,.1);box-shadow:0 10px 30px -20px rgba(31,58,46,.4);background:rgba(251,248,241,.96)}
 .nav{height:var(--header-h);display:flex;align-items:center;justify-content:space-between;gap:20px}
-.logo{display:flex;align-items:center;gap:13px;text-decoration:none;color:var(--forest)}
-.logo svg{width:48px;height:48px;flex:none;transition:transform .6s var(--ease)}
-.logo:hover svg{transform:rotate(-8deg) scale(1.05)}
-.logo-text{display:flex;flex-direction:column;line-height:1}
-.logo-text b{font:italic 600 1.62rem/1 var(--serif);color:var(--forest);letter-spacing:-.01em}
-.logo-text span{font-size:.62rem;letter-spacing:.3em;text-transform:uppercase;color:var(--sage-deep);font-weight:700;margin-top:6px}
-.nav-right{display:flex;align-items:center;gap:12px}
-.menu{display:flex;align-items:center;gap:2px;list-style:none;margin:0;padding:0}
-.menu a{position:relative;display:block;padding:.6em .9em;text-decoration:none;font-weight:600;font-size:.94rem;color:var(--forest)}
-.menu a::after{content:"";position:absolute;left:.9em;right:.9em;bottom:.3em;height:1.5px;background:var(--rose);transform:scaleX(0);transform-origin:left;transition:transform .4s var(--ease)}
-.menu a:hover::after,.menu a.active::after{transform:scaleX(1)}
-.burger{display:none;width:48px;height:48px;border-radius:50%;border:1.5px solid var(--line);background:transparent;cursor:pointer;position:relative;color:var(--forest)}
-.burger span{position:absolute;left:14px;right:14px;height:1.6px;background:currentColor;border-radius:2px;transition:transform .35s,opacity .2s,top .35s}
-.burger span:nth-child(1){top:17px}.burger span:nth-child(2){top:23px}.burger span:nth-child(3){top:29px}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink)}
+.logo-mark{width:44px;height:44px;border-radius:50%;background:var(--ink);color:var(--cream);display:grid;place-items:center;font:600 1.15rem/1 var(--serif);letter-spacing:.02em;box-shadow:inset 0 0 0 3px var(--ink),inset 0 0 0 4.5px var(--green-300)}
+.logo-text{display:flex;flex-direction:column;line-height:1.1}
+.logo-text b{font:600 1.45rem/1.05 var(--serif);color:var(--ink)}
+.logo-text span{font-size:.68rem;letter-spacing:.2em;text-transform:uppercase;color:var(--green-700);font-weight:600;margin-top:3px}
+.menu{display:flex;align-items:center;gap:6px;list-style:none;margin:0;padding:0}
+.menu a{display:block;padding:.55em .95em;border-radius:999px;text-decoration:none;font-weight:600;font-size:.95rem;color:var(--ink);transition:background .2s}
+.menu a:hover,.menu a.active{background:var(--green-100)}
+.nav-right{display:flex;align-items:center;gap:10px}
+.burger{display:none;width:48px;height:48px;border-radius:50%;border:1.5px solid rgba(31,58,46,.25);background:transparent;cursor:pointer;position:relative;color:var(--ink)}
+.burger span{position:absolute;left:13px;right:13px;height:2px;background:currentColor;border-radius:2px;transition:transform .3s,opacity .2s,top .3s}
+.burger span:nth-child(1){top:16px}.burger span:nth-child(2){top:23px}.burger span:nth-child(3){top:30px}
 .burger[aria-expanded="true"] span:nth-child(1){top:23px;transform:rotate(45deg)}
 .burger[aria-expanded="true"] span:nth-child(2){opacity:0}
 .burger[aria-expanded="true"] span:nth-child(3){top:23px;transform:rotate(-45deg)}
-@media (max-width:1020px){
-  :root{--header-h:70px}
+
+@media (max-width:980px){
+  :root{--header-h:68px}
   .burger{display:block}
   .nav-right .btn{display:none}
-  .menu{position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:stretch;gap:0;padding:0 24px;background:var(--ivory);border-bottom:1px solid var(--line);max-height:0;overflow:hidden;opacity:0;visibility:hidden;transition:max-height .5s var(--ease),opacity .3s,padding .3s,visibility 0s .5s}
-  .menu.open{max-height:560px;opacity:1;visibility:visible;padding:10px 24px 24px;transition:max-height .5s var(--ease),opacity .3s,padding .3s}
-  .menu a{padding:1em .2em;font-size:1.08rem;border-bottom:1px solid var(--line)}
-  .menu a::after{display:none}
-  .menu li:last-child a{border:0}
-  .menu .menu-cta{margin-top:12px}
-  .menu .menu-cta a{background:var(--forest);color:var(--ivory);text-align:center;border-radius:999px;border:0}
+  .menu{position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:stretch;gap:2px;padding:0 20px;background:var(--cream);border-bottom:1px solid rgba(31,58,46,.1);max-height:0;overflow:hidden;opacity:0;visibility:hidden;transition:max-height .45s ease,opacity .3s ease,padding .3s ease,visibility 0s .45s}
+  .menu.open{max-height:520px;opacity:1;visibility:visible;padding:14px 20px 22px;transition:max-height .45s ease,opacity .3s ease,padding .3s ease}
+  .menu a{padding:.9em 1em;font-size:1.05rem}
+  .menu .menu-cta{display:block;margin-top:8px}
+  .menu .menu-cta a{background:var(--ink);color:var(--cream);text-align:center}
 }
-@media (min-width:1021px){.menu .menu-cta{display:none}}
+@media (min-width:981px){.menu .menu-cta{display:none}}
 
-/* HERO */
-.hero{--sec-bg:var(--ivory);padding-top:clamp(34px,6vw,80px);padding-bottom:clamp(90px,11vw,150px);overflow:hidden;background:
-  radial-gradient(900px 560px at 88% 6%,var(--sage-soft),transparent 68%),
-  radial-gradient(640px 420px at 0% 96%,var(--blush),transparent 70%),var(--ivory)}
-.hero-grid{display:grid;grid-template-columns:1.12fr .88fr;gap:clamp(30px,5vw,80px);align-items:center;position:relative;z-index:3}
-.hero-copy .eyebrow{margin-bottom:1.4rem}
-.hero h1{margin-bottom:.45em}
-.hero .lead{max-width:30em;margin-bottom:2.1rem}
-.hero-actions{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:2.2rem;align-items:center}
-.hero-meta{display:flex;flex-wrap:wrap;gap:12px 26px;padding:0;margin:0;list-style:none;font-size:.95rem;color:var(--forest)}
-.hero-meta li{display:flex;align-items:center;gap:.55em;font-weight:600}
-.hero-meta svg{color:var(--sage-deep)}
-.hero-meta a{text-decoration:none;border-bottom:1px solid var(--rose)}
-.hero-visual{position:relative;justify-self:center;width:min(100%,450px)}
-.blob{position:absolute;z-index:0;border-radius:58% 42% 46% 54% / 46% 56% 44% 54%;animation:morph 16s ease-in-out infinite}
-.blob.b1{inset:-26px -34px 36px 34px;background:var(--sage);opacity:.55}
-.blob.b2{width:62%;aspect-ratio:1;left:-12%;bottom:-8%;background:var(--blush);animation-delay:-6s;animation-duration:20s}
-@keyframes morph{0%,100%{border-radius:58% 42% 46% 54% / 46% 56% 44% 54%;transform:rotate(0)}50%{border-radius:44% 56% 58% 42% / 56% 42% 58% 44%;transform:rotate(6deg)}}
-.hero-photo{position:relative;z-index:1;margin:0;border-radius:230px 230px 34px 34px;overflow:hidden;aspect-ratio:1506/2048;background:var(--sage-soft);box-shadow:var(--shadow)}
+/* Hero */
+.hero{padding-top:clamp(36px,6vw,70px);padding-bottom:clamp(60px,8vw,110px);background:
+  radial-gradient(900px 500px at 85% 10%,var(--green-100),transparent 70%),
+  radial-gradient(600px 400px at 0% 100%,var(--pink-soft),transparent 70%),var(--cream)}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(28px,5vw,70px);align-items:center}
+.hero h1 em{font-style:italic;color:var(--green-700)}
+.hero .lead{max-width:34em;margin-bottom:2rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:2rem}
+.hero-facts{display:flex;flex-wrap:wrap;gap:10px 22px;padding:0;margin:0;list-style:none;font-size:.95rem;color:var(--ink)}
+.hero-facts li{display:flex;align-items:center;gap:.5em;font-weight:600}
+.hero-facts svg{color:var(--green-700)}
+.hero-photo{position:relative;justify-self:center;width:min(100%,440px)}
+.hero-photo::before{content:"";position:absolute;inset:-18px -18px 28px 28px;border-radius:220px 220px 28px 28px;background:var(--green-200);z-index:0}
+.hero-photo::after{content:"";position:absolute;width:120px;height:120px;border-radius:50%;background:var(--pink-soft);left:-34px;bottom:-26px;z-index:0}
+.hero-photo figure{margin:0;position:relative;z-index:1;border-radius:200px 200px 24px 24px;overflow:hidden;box-shadow:var(--shadow);aspect-ratio:1506/2048;background:var(--green-100)}
 .hero-photo img{width:100%;height:100%;object-fit:cover}
-.float{position:absolute;z-index:3;display:flex;align-items:center;gap:.6em;background:var(--paper);color:var(--forest);padding:.65em 1.05em;border-radius:999px;font-size:.84rem;font-weight:700;box-shadow:var(--shadow-sm);animation:bob 7s ease-in-out infinite;white-space:nowrap}
-.float svg{color:var(--sage-deep);width:1.25em;height:1.25em}
-.float.f1{left:-8%;top:16%}
-.float.f2{right:-7%;top:46%;animation-delay:-2.4s}
-.float.f3{left:-4%;bottom:10%;animation-delay:-4.6s}
-@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
-.motto{position:absolute;z-index:3;right:-6%;bottom:-3%;max-width:210px;background:var(--forest);color:var(--ivory);border-radius:20px;padding:14px 18px;font:italic 500 1.2rem/1.2 var(--serif);box-shadow:var(--shadow)}
-.motto small{display:block;font:700 .6rem/1.3 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--sage);margin-bottom:6px;font-style:normal}
-.decor{position:absolute;z-index:1;pointer-events:none;color:var(--sage)}
-.decor.leaf1{width:130px;left:3%;top:8%;opacity:.55;animation:sway 9s ease-in-out infinite;transform-origin:50% 100%}
-.decor.leaf2{width:92px;right:6%;bottom:9%;opacity:.5;color:var(--rose);animation:sway 11s ease-in-out infinite reverse;transform-origin:50% 100%}
-.decor.wavebars{left:50%;bottom:7%;width:200px;opacity:.5;color:var(--sage-deep)}
-@keyframes sway{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(6deg)}}
-.wavebars rect{transform-box:fill-box;transform-origin:50% 100%;animation:eq 2.8s ease-in-out infinite}
-.wavebars rect:nth-child(2n){animation-delay:-.7s}.wavebars rect:nth-child(3n){animation-delay:-1.4s}.wavebars rect:nth-child(5n){animation-delay:-2.1s}
-@keyframes eq{0%,100%{transform:scaleY(.45)}50%{transform:scaleY(1)}}
-@media (max-width:900px){
+.hero-badge{position:absolute;z-index:2;right:-10px;bottom:46px;background:var(--warm);border-radius:18px;padding:12px 16px;box-shadow:var(--shadow);font:italic 600 1.15rem/1.2 var(--serif);color:var(--ink);max-width:190px}
+.hero-badge small{display:block;font:600 .68rem/1.3 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--green-700);margin-bottom:4px;font-style:normal}
+@media (max-width:860px){
   .hero-grid{grid-template-columns:1fr}
-  .hero-visual{order:-1;width:min(76%,340px);margin-bottom:12px}
-  .float.f1{left:-14%}.float.f2,.float.f3{display:none}
-  .motto{right:-12%;max-width:170px;font-size:1.02rem}
-  .decor.wavebars{display:none}
+  .hero-photo{order:-1;width:min(78%,340px)}
+  .hero-badge{right:-6px}
 }
 
-/* TRUST / ABOUT */
-.about{--sec-bg:var(--paper);background:var(--paper)}
-.about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(30px,5vw,80px);align-items:start}
-.pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:2rem}
-.pillar{padding:22px 20px;border-radius:var(--radius);background:var(--ivory);border:1px solid var(--line);transition:transform .4s var(--ease),box-shadow .4s}
-.pillar:nth-child(2){background:var(--blush);border-color:transparent;transform:translateY(14px)}
-.pillar:nth-child(3){background:var(--sage-soft);border-color:transparent}
-.pillar:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
-.pillar:nth-child(2):hover{transform:translateY(8px)}
-.pillar svg{width:2em;height:2em;color:var(--forest);margin-bottom:12px}
-.pillar h3{font-size:1.3rem;margin-bottom:.3em}
-.pillar p{font-size:.92rem;line-height:1.55;margin:0}
-.hours{background:var(--forest);color:var(--sage-soft);border-radius:32px;padding:clamp(28px,4vw,44px);position:relative;overflow:hidden}
-.hours::before{content:"";position:absolute;right:-70px;top:-70px;width:230px;height:230px;border-radius:50%;background:rgba(168,185,160,.14)}
-.hours::after{content:"";position:absolute;left:-40px;bottom:-60px;width:160px;height:160px;border-radius:58% 42% 46% 54%;background:rgba(235,218,213,.08)}
-.hours>*{position:relative;z-index:1}
-.hours h3{color:var(--ivory);font-size:2rem}
-.hours dl{margin:1.1rem 0 1.6rem}
-.hours dl div{display:flex;justify-content:space-between;gap:16px;padding:.85em 0;border-bottom:1px solid rgba(220,229,215,.2)}
-.hours dt{font-weight:600}
-.hours dd{margin:0;text-align:right}
-.hours dd.off{color:var(--blush)}
-.hours .addr{font-size:.95rem;margin-bottom:1.3rem;display:flex;gap:.6em;align-items:flex-start}
-.hours .btn{width:100%}
-.signature{margin-top:2.2rem;font:italic 500 1.7rem/1.25 var(--serif);color:var(--sage-deep);padding-left:20px;border-left:2px solid var(--rose)}
-@media (max-width:900px){.about-grid{grid-template-columns:1fr}.pillars{grid-template-columns:1fr}.pillar:nth-child(2){transform:none}}
+/* About */
+.about{background:var(--warm)}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,70px);align-items:start}
+.pillars{display:grid;gap:14px;margin-top:1.6rem}
+.pillar{display:flex;gap:16px;align-items:flex-start;padding:18px 20px;border-radius:var(--radius);background:var(--green-50);border:1px solid var(--green-100)}
+.pillar svg{color:var(--green-700);margin-top:3px;width:1.6em;height:1.6em}
+.pillar h3{font-size:1.3rem;margin:0 0 .15em}
+.pillar p{margin:0;font-size:.97rem}
+.hours-card{background:var(--ink);color:var(--green-100);border-radius:28px;padding:clamp(26px,4vw,40px);position:relative;overflow:hidden}
+.hours-card::after{content:"";position:absolute;right:-60px;top:-60px;width:200px;height:200px;border-radius:50%;background:rgba(183,207,174,.12)}
+.hours-card h3{color:var(--cream);font-size:1.9rem}
+.hours-card dl{margin:1.2rem 0 1.6rem;display:grid;gap:0}
+.hours-card dl div{display:flex;justify-content:space-between;gap:16px;padding:.8em 0;border-bottom:1px solid rgba(210,226,203,.18)}
+.hours-card dt{font-weight:600}
+.hours-card dd{margin:0;text-align:right}
+.hours-card dd.off{color:var(--pink)}
+.hours-card .btn{width:100%}
+.hours-card .btn-primary{background:var(--cream);color:var(--ink)}
+.hours-card .btn-primary:hover{background:var(--green-200)}
+.quote{margin-top:1.6rem;font:italic 500 1.5rem/1.3 var(--serif);color:var(--green-700);padding-left:18px;border-left:3px solid var(--pink)}
+@media (max-width:860px){.about-grid{grid-template-columns:1fr}}
 
-/* SERVICES bento */
-.services{--sec-bg:var(--beige);background:var(--beige)}
-.bento{display:grid;grid-template-columns:repeat(6,1fr);gap:18px;align-items:start}
-.svc{grid-column:span 2;border-radius:var(--radius);background:var(--paper);overflow:hidden;transition:transform .45s var(--ease),box-shadow .45s;position:relative}
-.svc:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
-.svc.wide{grid-column:span 3}
-.svc.s1{background:var(--forest);color:var(--sage-soft)}
-.svc.s1 h3{color:var(--ivory)}
-.svc.s2{background:var(--blush)}
-.svc.s4{background:var(--sage-soft)}
-.svc.s6{background:var(--ivory);border:1px solid var(--line)}
-.svc-btn{display:block;width:100%;text-align:left;background:none;border:0;padding:clamp(24px,3vw,34px);color:inherit;cursor:pointer;position:relative}
-.svc-ico{width:62px;height:62px;border-radius:20px;background:var(--ivory);color:var(--forest);display:grid;place-items:center;margin-bottom:20px;transition:transform .5s var(--ease)}
-.svc.s1 .svc-ico{background:rgba(250,248,242,.12);color:var(--sage)}
-.svc.s1 .svc-ico .ac{fill:rgba(235,218,213,.5)}
-.svc:hover .svc-ico{transform:rotate(-6deg) scale(1.06)}
-.svc-ico svg{width:30px;height:30px}
-.svc h3{margin-bottom:.35em;font-size:1.6rem}
-.svc-sum{font-size:.98rem;line-height:1.6;margin:0;padding-right:2.4rem}
-.svc-plus{position:absolute;right:22px;bottom:26px;width:38px;height:38px;border-radius:50%;border:1.5px solid currentColor;display:grid;place-items:center;opacity:.8;transition:transform .45s var(--ease),background .3s,color .3s}
-.svc-plus::before,.svc-plus::after{content:"";position:absolute;width:14px;height:1.6px;background:currentColor;border-radius:2px;transition:transform .45s var(--ease)}
-.svc-plus::after{transform:rotate(90deg)}
-.svc-btn[aria-expanded="true"] .svc-plus{transform:rotate(180deg);background:var(--forest);color:var(--ivory)}
-.svc.s1 .svc-btn[aria-expanded="true"] .svc-plus{background:var(--sage);color:var(--forest)}
-.svc-btn[aria-expanded="true"] .svc-plus::after{transform:rotate(0)}
-.svc-more{display:grid;grid-template-rows:0fr;transition:grid-template-rows .55s var(--ease)}
-.svc-more.open{grid-template-rows:1fr}
-.svc-more>div{overflow:hidden}
-.svc-more-in{padding:0 clamp(24px,3vw,34px) clamp(24px,3vw,32px);border-top:1px dashed currentColor;margin:0 clamp(24px,3vw,34px);padding-inline:0;padding-top:18px}
-.svc-more p{font-size:.95rem;margin-bottom:1rem}
-.svc-more a.btn{min-height:44px;font-size:.9rem;padding:.6em 1.2em}
-.extra{margin-top:26px;padding:22px 28px;border-radius:var(--radius);background:rgba(250,248,242,.7);border:1px solid var(--line);display:flex;flex-wrap:wrap;gap:12px 22px;align-items:center}
-.extra b{font:600 1.3rem var(--serif);color:var(--forest)}
+/* Services */
+.services{background:linear-gradient(180deg,var(--cream),var(--green-50))}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{background:var(--warm);border:1px solid rgba(31,58,46,.08);border-radius:var(--radius);padding:30px 28px;transition:transform .35s ease,box-shadow .35s ease,border-color .35s}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:var(--green-300)}
+.card .ico{width:58px;height:58px;border-radius:18px;background:var(--green-100);color:var(--green-700);display:grid;place-items:center;margin-bottom:20px;transition:background .3s}
+.card:nth-child(even) .ico{background:var(--pink-soft);color:var(--pink-deep)}
+.card:hover .ico{background:var(--green-200)}
+.card:nth-child(even):hover .ico{background:var(--pink)}
+.card .ico svg{width:28px;height:28px}
+.card h3{font-size:1.55rem}
+.card p{margin:0;font-size:.98rem}
+.extra{margin-top:30px;padding:22px 26px;border-radius:var(--radius);background:var(--green-100);display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center}
+.extra b{font:600 1.25rem var(--serif);color:var(--ink)}
 .extra ul{list-style:none;display:flex;flex-wrap:wrap;gap:10px;margin:0;padding:0}
-.extra li{background:var(--paper);padding:.4em 1.05em;border-radius:999px;font-size:.9rem;font-weight:600;color:var(--forest);border:1px solid var(--line)}
-.note{font-size:.88rem;margin-top:20px;text-align:center}
-@media (max-width:980px){.bento{grid-template-columns:repeat(2,1fr)}.svc,.svc.wide{grid-column:span 1}}
-@media (max-width:620px){.bento{grid-template-columns:1fr}}
+.extra li{background:var(--warm);padding:.35em 1em;border-radius:999px;font-size:.92rem;font-weight:600;color:var(--ink)}
+.note{font-size:.9rem;color:var(--ink-soft);margin-top:22px;text-align:center}
+@media (max-width:980px){.cards{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:640px){.cards{grid-template-columns:1fr}}
 
-/* PROCESS */
-.process{--sec-bg:var(--ivory);background:var(--ivory)}
-.process-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(30px,5vw,80px);align-items:start}
-.steps{list-style:none;margin:0;padding:0;position:relative;counter-reset:st}
-.steps::before{content:"";position:absolute;left:25px;top:12px;bottom:12px;width:1.5px;background:repeating-linear-gradient(var(--sage) 0 6px,transparent 6px 12px)}
-.steps li{counter-increment:st;position:relative;padding:0 0 30px 74px}
-.steps li:last-child{padding-bottom:0}
-.steps li::before{content:counter(st);position:absolute;left:0;top:0;width:52px;height:52px;border-radius:50%;background:var(--paper);border:1.5px solid var(--sage);display:grid;place-items:center;font:600 1.4rem var(--serif);color:var(--forest);transition:background .4s,color .4s,transform .4s var(--ease)}
-.steps li:hover::before{background:var(--forest);color:var(--ivory);transform:scale(1.08)}
-.steps h3{font-size:1.45rem;margin-bottom:.2em}
-.steps p{margin:0;font-size:.97rem}
-.process-visual{position:sticky;top:calc(var(--header-h) + 24px)}
-@media (max-width:900px){.process-grid{grid-template-columns:1fr}.process-visual{position:static;max-width:460px;margin-inline:auto;order:-1}}
-
-/* image buttons */
-.zoomable{display:block;position:relative;border:0;padding:0;background:var(--sage-soft);border-radius:var(--radius);overflow:hidden;cursor:zoom-in;box-shadow:var(--shadow);width:100%;color:inherit;text-align:left}
-.zoomable img{width:100%;height:auto;transition:transform .8s var(--ease)}
-.zoomable:hover img{transform:scale(1.03)}
-.zoom-hint{position:absolute;right:12px;bottom:12px;display:inline-flex;align-items:center;gap:.45em;background:rgba(255,253,249,.94);color:var(--forest);padding:.5em .95em;border-radius:999px;font-size:.8rem;font-weight:700;box-shadow:var(--shadow-sm);transition:transform .35s var(--ease)}
-.zoomable:hover .zoom-hint{transform:translateY(-3px)}
+/* Parents */
+.parents{background:var(--warm)}
+.parents-grid{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,5vw,70px);align-items:start}
+.zoomable{display:block;position:relative;border:0;padding:0;background:var(--green-100);border-radius:var(--radius);overflow:hidden;cursor:zoom-in;box-shadow:var(--shadow);width:100%;font:inherit;color:inherit}
+.zoomable img{width:100%;height:auto;transition:transform .6s ease}
+.zoomable:hover img{transform:scale(1.025)}
+.zoom-hint{position:absolute;right:12px;bottom:12px;display:inline-flex;align-items:center;gap:.4em;background:rgba(255,253,249,.94);color:var(--ink);padding:.5em .9em;border-radius:999px;font-size:.82rem;font-weight:700;box-shadow:var(--shadow-sm)}
 .zoom-hint svg{width:1.1em;height:1.1em}
-.js .rv-img::after{content:"";position:absolute;inset:0;background:var(--blush);transform-origin:top;transition:transform 1.15s cubic-bezier(.7,0,.2,1);z-index:2;pointer-events:none}
-.js .rv-img.in::after{transform:scaleY(0)}
-.js .rv-img img{transform:scale(1.14)}
-.js .rv-img.in img{transform:scale(1)}
-.js .rv-img.in:hover img{transform:scale(1.03)}
-.rv-img img{transition:transform 1.6s var(--ease)}
-
-/* PARENTS */
-.parents{--sec-bg:var(--paper);background:var(--paper)}
-.parents-grid{display:grid;grid-template-columns:minmax(0,.78fr) minmax(0,1.22fr);gap:clamp(30px,5vw,80px);align-items:start}
-.signs{counter-reset:s;list-style:none;margin:1.5rem 0 1.8rem;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:12px 22px}
-.signs li{counter-increment:s;display:flex;gap:13px;align-items:flex-start;font-size:.97rem;line-height:1.45;color:var(--forest);font-weight:600}
-.signs li::before{content:counter(s);flex:none;width:32px;height:32px;border-radius:50%;background:var(--sage-soft);color:var(--forest);display:grid;place-items:center;font:700 .85rem var(--sans)}
-.signs li:nth-child(even)::before{background:var(--blush)}
-.callout{background:var(--blush);border-radius:var(--radius);padding:24px 28px;color:var(--forest);position:relative}
+.signs{counter-reset:s;list-style:none;margin:1.4rem 0 1.8rem;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:10px 18px}
+.signs li{counter-increment:s;display:flex;gap:12px;align-items:flex-start;font-size:.96rem;line-height:1.45;color:var(--ink);font-weight:600}
+.signs li::before{content:counter(s);flex:none;width:30px;height:30px;border-radius:50%;background:var(--green-200);color:var(--ink);display:grid;place-items:center;font:700 .85rem var(--sans)}
+.signs li:nth-child(even)::before{background:var(--pink-soft)}
+.callout{background:var(--pink-soft);border-radius:var(--radius);padding:22px 26px;color:var(--ink)}
 .callout p{margin:0}
-@media (max-width:900px){.parents-grid{grid-template-columns:1fr}.parents-grid .zoomable{max-width:460px;margin-inline:auto}.signs{grid-template-columns:1fr}}
+@media (max-width:860px){.parents-grid{grid-template-columns:1fr}.parents-grid .zoomable{max-width:460px;margin-inline:auto}.signs{grid-template-columns:1fr}}
 
-/* EDU CENTER */
-.edu{--sec-bg:var(--sage-soft);background:var(--sage-soft)}
-.tabs{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:34px}
-.tab{border:1.5px solid var(--forest);background:transparent;color:var(--forest);padding:.65em 1.3em;border-radius:999px;font-weight:700;font-size:.92rem;cursor:pointer;min-height:46px;transition:background .3s,color .3s,transform .3s var(--ease)}
-.tab:hover{transform:translateY(-2px)}
-.tab[aria-selected="true"]{background:var(--forest);color:var(--ivory)}
-.edu-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:22px;align-items:start}
-.edu-card{background:var(--paper);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-sm);transition:transform .45s var(--ease),box-shadow .45s,opacity .4s}
-.edu-card:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
-.edu-card[hidden]{display:none}
-.edu-card .zoomable{border-radius:0;box-shadow:none}
-.edu-body{padding:22px 24px 26px}
-.edu-body .tag{display:inline-block;font-size:.68rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--rose);margin-bottom:8px}
-.edu-body h3{font-size:1.4rem;margin-bottom:.35em}
-.edu-body p{font-size:.94rem;line-height:1.6;margin:0}
-.disclaimer{margin-top:28px;padding:16px 22px;border-radius:18px;background:rgba(250,248,242,.75);border:1px dashed var(--sage-deep);font-size:.92rem}
+/* Topics */
+.topics{background:var(--green-50)}
+.topic{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(24px,5vw,64px);align-items:center;padding:clamp(22px,3vw,32px) 0}
+.topic+.topic{border-top:1px solid rgba(31,58,46,.1)}
+.topic:nth-child(even) .topic-media{order:2}
+.topic-media .zoomable{max-width:440px}
+.topic-media.wide .zoomable{max-width:none}
+.topic .num{font:600 1rem var(--sans);letter-spacing:.16em;color:var(--pink-deep);margin-bottom:.4rem}
+.topic p{max-width:34em}
+@media (max-width:860px){
+  .topic{grid-template-columns:1fr}
+  .topic:nth-child(even) .topic-media{order:0}
+  .topic-media .zoomable{margin-inline:auto}
+}
+.disclaimer{margin-top:20px;padding:16px 20px;border-radius:16px;background:var(--warm);border:1px dashed var(--green-300);font-size:.92rem}
 
-/* DEV */
-.dev{--sec-bg:var(--forest);background:var(--forest);color:var(--sage-soft);overflow:hidden}
-.dev h2{color:var(--ivory)}
-.dev h2 em{color:var(--sage)}
-.dev .eyebrow{color:var(--sage)}
-.dev .eyebrow::before{background:var(--blush)}
-.dev .lead{color:var(--sage-soft)}
-.dev-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,5vw,80px);align-items:center;position:relative;z-index:2}
+/* Professional development */
+.dev{background:var(--ink);color:var(--green-100);overflow:hidden}
+.dev h2{color:var(--cream)}
+.dev .eyebrow{color:var(--green-300)}
+.dev .lead{color:var(--green-200)}
+.dev-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,70px);align-items:center}
 .dev-list{display:grid;gap:16px}
-.dev-item{display:flex;gap:18px;padding:24px 26px;border-radius:var(--radius);background:rgba(250,248,242,.07);border:1px solid rgba(220,229,215,.2);transition:background .35s,transform .45s var(--ease)}
-.dev-item:hover{background:rgba(250,248,242,.12);transform:translateX(6px)}
-.dev-item svg{color:var(--blush);margin-top:5px;width:1.8em;height:1.8em}
-.dev-item h3{color:var(--ivory);font-size:1.5rem;margin-bottom:.2em}
-.dev-item p{margin:0;font-size:.95rem;color:var(--sage-soft)}
-.dev .small{font-size:.88rem;color:var(--sage);margin-top:1.4rem}
-.dev::after{content:"";position:absolute;right:-120px;top:-120px;width:420px;height:420px;border-radius:58% 42% 46% 54%;background:rgba(168,185,160,.1)}
+.dev-item{display:flex;gap:18px;padding:22px 24px;border-radius:var(--radius);background:rgba(255,253,249,.06);border:1px solid rgba(210,226,203,.18);transition:background .3s,transform .3s}
+.dev-item:hover{background:rgba(255,253,249,.1);transform:translateX(4px)}
+.dev-item svg{color:var(--pink);margin-top:4px;width:1.7em;height:1.7em}
+.dev-item h3{color:var(--cream);font-size:1.5rem;margin-bottom:.2em}
+.dev-item p{margin:0;font-size:.96rem;color:var(--green-200)}
+.dev .small{font-size:.88rem;color:var(--green-300);margin-top:1.4rem}
 @media (max-width:860px){.dev-grid{grid-template-columns:1fr}}
 
-/* DEV / QUALIFICATIONS */
-.dev-top{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(30px,5vw,80px);align-items:center;position:relative;z-index:2;margin-bottom:clamp(40px,6vw,70px)}
-.dev .zoomable{background:rgba(250,248,242,.1);box-shadow:0 30px 60px -30px rgba(0,0,0,.6)}
-.dev .zoom-hint{background:rgba(255,253,249,.95)}
-.quals{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;position:relative;z-index:2;align-items:start}
-.qual{padding:24px 26px;border-radius:var(--radius);background:rgba(250,248,242,.07);border:1px solid rgba(220,229,215,.2);transition:background .35s,transform .45s var(--ease)}
-.qual:hover{background:rgba(250,248,242,.12);transform:translateY(-5px)}
-.qual .qd{display:inline-block;font-size:.7rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--blush);margin-bottom:10px}
-.qual h3{color:var(--ivory);font-size:1.4rem;margin-bottom:.35em}
-.qual p{margin:0;font-size:.92rem;line-height:1.55;color:var(--sage-soft)}
-.qual.hl{background:var(--blush);border-color:transparent}
-.qual.hl .qd{color:var(--rose)}
-.qual.hl h3{color:var(--forest)}
-.qual.hl p{color:var(--ink-soft)}
-.qual-fig{grid-row:span 2}
-.qual-fig .cap{margin:12px 4px 0;font-size:.85rem;color:var(--sage)}
-.dev .small a{color:var(--blush)}
-@media (max-width:980px){.quals{grid-template-columns:repeat(2,1fr)}.qual-fig{grid-row:auto}.dev-top{grid-template-columns:1fr}}
-@media (max-width:620px){.quals{grid-template-columns:1fr}}
-
-/* GALLERY */
-.gallery{--sec-bg:var(--ivory);background:var(--ivory)}
+/* Gallery */
+.gallery{background:var(--warm)}
 .masonry{columns:3;column-gap:20px}
-.shot{break-inside:avoid;margin:0 0 20px;position:relative;border-radius:var(--radius);overflow:hidden;background:var(--sage-soft);box-shadow:var(--shadow-sm);display:block;width:100%;border:0;padding:0;cursor:zoom-in;text-align:left;transform:translateZ(0)}
-.shot img{width:100%;height:auto;transition:transform .8s var(--ease)}
-.shot:hover img{transform:scale(1.045)}
-.shot figcaption{position:absolute;left:0;right:0;bottom:0;padding:48px 18px 16px;background:linear-gradient(180deg,transparent,rgba(48,72,59,.88));color:#fff;font-size:.88rem;font-weight:600;line-height:1.35;opacity:0;transform:translateY(10px);transition:opacity .4s,transform .45s var(--ease)}
+.shot{break-inside:avoid;margin:0 0 20px;position:relative;border-radius:var(--radius);overflow:hidden;background:var(--green-100);box-shadow:var(--shadow-sm);display:block;width:100%;border:0;padding:0;cursor:zoom-in;text-align:left;font:inherit}
+.shot img{width:100%;height:auto;transition:transform .6s ease,filter .4s}
+.shot:hover img{transform:scale(1.04)}
+.shot figcaption{position:absolute;left:0;right:0;bottom:0;padding:44px 16px 14px;background:linear-gradient(180deg,transparent,rgba(31,58,46,.82));color:#fff;font-size:.88rem;font-weight:600;line-height:1.35;opacity:0;transform:translateY(8px);transition:opacity .35s,transform .35s}
 .shot:hover figcaption,.shot:focus-visible figcaption{opacity:1;transform:none}
 @media (hover:none){.shot figcaption{opacity:1;transform:none}}
 @media (max-width:900px){.masonry{columns:2}}
 @media (max-width:560px){.masonry{columns:1}}
 
-/* FAQ */
-.faq{--sec-bg:var(--beige);background:var(--beige)}
-.faq-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(30px,5vw,80px);align-items:start}
-.faq-list{display:grid;gap:12px}
-.qa{background:var(--paper);border-radius:22px;border:1px solid var(--line);overflow:hidden;transition:box-shadow .35s,border-color .35s}
-.qa:hover{box-shadow:var(--shadow-sm)}
-.qa.open{border-color:var(--sage)}
-.qa-q{display:flex;align-items:center;justify-content:space-between;gap:16px;width:100%;background:none;border:0;padding:20px 24px;text-align:left;cursor:pointer;color:var(--forest);font:600 1.05rem/1.4 var(--sans);min-height:60px}
-.qa-q .pm{flex:none;width:32px;height:32px;border-radius:50%;background:var(--sage-soft);position:relative;transition:transform .45s var(--ease),background .3s}
-.qa-q .pm::before,.qa-q .pm::after{content:"";position:absolute;left:50%;top:50%;width:12px;height:1.6px;margin:-.8px 0 0 -6px;background:var(--forest);transition:transform .45s var(--ease)}
-.qa-q .pm::after{transform:rotate(90deg)}
-.qa.open .pm{background:var(--blush);transform:rotate(180deg)}
-.qa.open .pm::after{transform:rotate(0)}
-.qa-a{display:grid;grid-template-rows:0fr;transition:grid-template-rows .5s var(--ease)}
-.qa.open .qa-a{grid-template-rows:1fr}
-.qa-a>div{overflow:hidden}
-.qa-a p{padding:0 24px 22px;margin:0;font-size:.97rem}
-@media (max-width:900px){.faq-grid{grid-template-columns:1fr}}
-
-/* CONTACT */
-.contact{--sec-bg:var(--forest);background:var(--forest);color:var(--sage-soft);overflow:hidden}
-.contact h2{color:var(--ivory)}
-.contact h2 em{color:var(--sage)}
-.contact .eyebrow{color:var(--sage)}
-.contact .eyebrow::before{background:var(--blush)}
-.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(26px,4vw,56px);align-items:start}
-.info-list{list-style:none;margin:1.5rem 0 1.7rem;padding:0;display:grid;gap:16px}
-.info-list li{display:flex;gap:15px;align-items:flex-start}
-.info-list .ico{width:48px;height:48px;border-radius:16px;background:rgba(250,248,242,.1);color:var(--sage);display:grid;place-items:center;flex:none}
-.info-list small{display:block;font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--sage);font-weight:700}
-.info-list a{text-decoration:none;font-weight:700;color:var(--ivory)}
+/* Contact */
+.contact{background:linear-gradient(180deg,var(--green-50),var(--green-100))}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,52px);align-items:start}
+.info-list{list-style:none;margin:1.4rem 0 1.6rem;padding:0;display:grid;gap:14px}
+.info-list li{display:flex;gap:14px;align-items:flex-start}
+.info-list .ico{width:46px;height:46px;border-radius:14px;background:var(--warm);color:var(--green-700);display:grid;place-items:center;flex:none;box-shadow:var(--shadow-sm)}
+.info-list small{display:block;font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;color:var(--green-700);font-weight:700}
+.info-list a{text-decoration:none;font-weight:700;color:var(--ink)}
 .info-list a:hover{text-decoration:underline}
-.info-list .big{font:600 1.9rem/1.2 var(--serif)}
+.info-list .big{font:600 1.7rem/1.2 var(--serif)}
 .cta-row{display:flex;flex-wrap:wrap;gap:12px}
-.map{margin-top:28px;border-radius:var(--radius);overflow:hidden;box-shadow:0 20px 50px -24px rgba(0,0,0,.6);background:var(--sage-soft);aspect-ratio:16/10;position:relative}
-.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0;z-index:1}
-.map .fallback{position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:20px;color:var(--forest)}
-.form-card{background:var(--ivory);border-radius:32px;padding:clamp(26px,4vw,44px);color:var(--ink-soft);box-shadow:0 30px 60px -30px rgba(0,0,0,.55)}
-.form-card h3{font-size:2rem}
+.map{margin-top:26px;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);background:var(--green-200);aspect-ratio:16/10;position:relative}
+.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.map .fallback{position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:20px;z-index:0;color:var(--ink)}
+.map iframe{z-index:1}
+.form-card{background:var(--warm);border-radius:28px;padding:clamp(24px,4vw,40px);box-shadow:var(--shadow)}
+.form-card h3{font-size:1.9rem}
 .field{margin-bottom:16px}
-label{display:block;font-weight:700;font-size:.9rem;color:var(--forest);margin-bottom:6px}
-input[type=text],textarea{width:100%;font:inherit;font-size:1rem;color:var(--forest);background:var(--paper);border:1.5px solid var(--beige);border-radius:16px;padding:.85em 1.05em;transition:border-color .25s,box-shadow .25s;min-height:52px}
+label{display:block;font-weight:700;font-size:.9rem;color:var(--ink);margin-bottom:6px}
+input[type=text],textarea{width:100%;font:inherit;font-size:1rem;color:var(--ink);background:var(--cream);border:1.5px solid var(--green-200);border-radius:14px;padding:.85em 1em;transition:border-color .2s,box-shadow .2s;min-height:50px}
 textarea{min-height:140px;resize:vertical}
-input:focus,textarea:focus{outline:none;border-color:var(--sage-deep);box-shadow:0 0 0 4px rgba(168,185,160,.35)}
-.field.err input,.field.err textarea{border-color:var(--rose)}
-.err-msg{display:none;color:#9b4a42;font-size:.85rem;margin-top:4px;font-weight:600}
+input:focus,textarea:focus{outline:none;border-color:var(--green-500);box-shadow:0 0 0 4px rgba(111,149,104,.2)}
+.field.err input,.field.err textarea{border-color:var(--pink-deep)}
+.err-msg{display:none;color:var(--pink-deep);font-size:.85rem;margin-top:4px;font-weight:600}
 .field.err .err-msg{display:block}
-.check{display:flex;gap:10px;align-items:flex-start;font-size:.88rem;margin-bottom:16px;font-weight:500}
-.check input{width:20px;height:20px;margin-top:3px;accent-color:var(--forest);flex:none}
-.form-note{font-size:.86rem;background:var(--sage-soft);border-radius:14px;padding:13px 16px;margin-bottom:18px;border-left:3px solid var(--rose);color:var(--forest)}
-.form-status{margin-top:14px;font-size:.92rem;font-weight:600;color:var(--forest);min-height:1.4em}
+.check{display:flex;gap:10px;align-items:flex-start;font-size:.88rem;margin-bottom:16px}
+.check input{width:20px;height:20px;margin-top:3px;accent-color:var(--green-700);flex:none}
+.form-note{font-size:.86rem;background:var(--green-50);border-radius:12px;padding:12px 14px;margin-bottom:18px;border-left:3px solid var(--pink)}
+.form-status{margin-top:14px;font-size:.92rem;font-weight:600;color:var(--ink);min-height:1.4em}
 .form-card .btn{width:100%}
 @media (max-width:900px){.contact-grid{grid-template-columns:1fr}}
 
-/* FOOTER */
-footer{background:#263a2f;color:var(--sage-soft);padding:70px 0 34px}
+/* Footer */
+footer{background:var(--ink);color:var(--green-200);padding:64px 0 28px}
 .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1.2fr;gap:40px}
-footer h3{color:var(--ivory);font-size:1.4rem;margin-bottom:.7em}
+footer h3{color:var(--cream);font-size:1.35rem;margin-bottom:.7em}
 footer a{text-decoration:none}
 footer a:hover{color:#fff;text-decoration:underline}
-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:9px}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
 footer p{font-size:.95rem}
-.foot-brand{display:flex;align-items:center;gap:12px;margin-bottom:14px;color:var(--ivory)}
-.foot-brand svg{width:46px;height:46px}
-.foot-brand b{font:italic 600 1.7rem/1 var(--serif)}
-.foot-bottom{margin-top:46px;padding-top:22px;border-top:1px solid rgba(220,229,215,.18);display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-between;font-size:.85rem;color:var(--sage)}
+.foot-logo{font:600 1.8rem/1.1 var(--serif);color:var(--cream);margin-bottom:.3em}
+.foot-bottom{margin-top:44px;padding-top:22px;border-top:1px solid rgba(210,226,203,.18);display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-between;font-size:.85rem;color:var(--green-300)}
 .linkbtn{background:none;border:0;color:inherit;font:inherit;cursor:pointer;text-decoration:underline;padding:0}
 @media (max-width:860px){.foot-grid{grid-template-columns:1fr;gap:30px}}
 
-/* floating UI */
-.to-top{position:fixed;right:18px;bottom:18px;width:52px;height:52px;border-radius:50%;border:0;background:var(--forest);color:var(--ivory);display:grid;place-items:center;cursor:pointer;box-shadow:var(--shadow);opacity:0;visibility:hidden;transform:translateY(12px);transition:opacity .3s,transform .3s,visibility .3s,background .2s;z-index:120}
+/* Floating */
+.to-top{position:fixed;right:18px;bottom:18px;width:52px;height:52px;border-radius:50%;border:0;background:var(--ink);color:var(--cream);display:grid;place-items:center;cursor:pointer;box-shadow:var(--shadow);opacity:0;visibility:hidden;transform:translateY(12px);transition:opacity .3s,transform .3s,visibility .3s,background .2s;z-index:90}
 .to-top.show{opacity:1;visibility:visible;transform:none}
-.to-top:hover{background:var(--sage-deep)}
-.mbar{display:none}
-@media (max-width:760px){
-  body{padding-bottom:calc(76px + env(safe-area-inset-bottom))}
-  .mbar{display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:140;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(250,248,242,.96);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-top:1px solid var(--line)}
-  .mbar a{display:flex;align-items:center;justify-content:center;gap:.45em;min-height:50px;border-radius:999px;font-weight:700;font-size:.88rem;text-decoration:none}
-  .mbar .m1{background:var(--forest);color:var(--ivory)}
-  .mbar .m2{background:var(--sage-soft);color:var(--forest)}
-  .mbar .m3{background:var(--blush);color:var(--forest)}
-  .mbar svg{width:1.2em;height:1.2em}
-  .to-top{bottom:calc(88px + env(safe-area-inset-bottom));width:46px;height:46px}
-}
+.to-top:hover{background:var(--green-700)}
+.call-fab{display:none;position:fixed;left:18px;bottom:18px;z-index:90;min-height:52px;padding:0 20px;border-radius:999px;background:var(--pink-soft);color:var(--ink);font-weight:700;text-decoration:none;align-items:center;gap:.5em;box-shadow:var(--shadow);border:1.5px solid var(--pink)}
+@media (max-width:700px){.call-fab{display:inline-flex}}
 
-/* Lightbox + dialog */
-.lb{position:fixed;inset:0;z-index:400;background:rgba(26,40,32,.94);display:none;align-items:center;justify-content:center;padding:56px 16px 64px}
-.lb.open{display:flex;animation:fade .3s ease}
+/* Lightbox */
+.lb{position:fixed;inset:0;z-index:300;background:rgba(18,32,25,.93);display:none;align-items:center;justify-content:center;padding:56px 16px 64px}
+.lb.open{display:flex;animation:fade .25s ease}
 .lb figure{margin:0;max-width:min(1100px,100%);max-height:100%;display:flex;flex-direction:column;align-items:center;gap:12px}
-.lb img{max-width:100%;max-height:calc(100vh - 150px);width:auto;height:auto;object-fit:contain;border-radius:14px;background:var(--sage-soft)}
-.lb figcaption{color:var(--sage-soft);font-size:.95rem;text-align:center}
-.lb button{position:absolute;width:50px;height:50px;border-radius:50%;border:0;background:rgba(250,248,242,.14);color:#fff;cursor:pointer;display:grid;place-items:center;transition:background .2s}
-.lb button:hover{background:rgba(250,248,242,.28)}
-.lb .x{top:14px;right:14px}.lb .prev{left:12px;top:50%;margin-top:-25px}.lb .next{right:12px;top:50%;margin-top:-25px}
-@media (max-width:600px){.lb .prev,.lb .next{top:auto;bottom:10px;margin:0}.lb .prev{left:calc(50% - 58px)}.lb .next{right:calc(50% - 58px)}}
+.lb img{max-width:100%;max-height:calc(100vh - 150px);width:auto;height:auto;object-fit:contain;border-radius:12px;background:var(--green-100)}
+.lb figcaption{color:var(--green-100);font-size:.95rem;text-align:center}
+.lb button{position:absolute;width:48px;height:48px;border-radius:50%;border:0;background:rgba(255,253,249,.14);color:#fff;cursor:pointer;display:grid;place-items:center;transition:background .2s}
+.lb button:hover{background:rgba(255,253,249,.28)}
+.lb .x{top:14px;right:14px}
+.lb .prev{left:12px;top:50%;margin-top:-24px}
+.lb .next{right:12px;top:50%;margin-top:-24px}
+@media (max-width:600px){.lb .prev,.lb .next{top:auto;bottom:10px;margin:0}.lb .prev{left:calc(50% - 56px)}.lb .next{right:calc(50% - 56px)}}
 @keyframes fade{from{opacity:0}to{opacity:1}}
-dialog.policy{border:0;border-radius:26px;max-width:min(680px,calc(100% - 32px));max-height:86vh;padding:0;background:var(--paper);color:var(--ink-soft);box-shadow:0 30px 80px -20px rgba(0,0,0,.5)}
-dialog.policy::backdrop{background:rgba(26,40,32,.6)}
-.policy-in{padding:32px 32px 28px;overflow:auto;max-height:86vh}
+
+dialog.policy{border:0;border-radius:24px;max-width:min(680px,calc(100% - 32px));max-height:86vh;padding:0;background:var(--warm);color:var(--ink-soft);box-shadow:0 30px 80px -20px rgba(0,0,0,.5)}
+dialog.policy::backdrop{background:rgba(18,32,25,.6)}
+.policy-in{padding:30px 30px 26px;overflow:auto;max-height:86vh}
 .policy-in h3{font-size:1.9rem}
-.policy-in h4{font:700 1rem var(--sans);color:var(--forest);margin:1.2em 0 .3em}
-.policy-in p{font-size:.95rem}
+.policy-in h4{font:700 1rem var(--sans);color:var(--ink);margin:1.2em 0 .3em}
+.policy-in p,.policy-in li{font-size:.95rem}
 
 /* Reveal */
-.js .reveal{opacity:0;transform:translateY(28px);transition:opacity .9s var(--ease),transform .9s var(--ease);transition-delay:var(--d,0s)}
+.js .reveal{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0s)}
 .js .reveal.in{opacity:1;transform:none}
-.img-missing{background:var(--sage-soft);min-height:160px}
-
-/* WINTER (seasonal, toggle-able) */
-.snow-toggle{position:fixed;right:18px;bottom:82px;width:46px;height:46px;border-radius:50%;border:1.5px solid var(--sage);background:var(--paper);color:var(--forest);cursor:pointer;box-shadow:var(--shadow-sm);z-index:120;display:grid;place-items:center;transition:transform .25s var(--ease),opacity .25s}
-.snow-toggle svg{width:22px;height:22px}
-.snow-toggle:hover{transform:scale(1.08) rotate(30deg)}
-.snow-toggle[aria-pressed="false"]{opacity:.7}
-@media (max-width:760px){.snow-toggle{bottom:calc(144px + env(safe-area-inset-bottom));width:42px;height:42px}}
-#snow{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:110;display:none}
-#frost{position:fixed;inset:0;pointer-events:none;z-index:109;opacity:0;transition:opacity 1s;background:radial-gradient(ellipse at center,transparent 60%,rgba(168,185,160,.2) 100%)}
-.winter #frost{opacity:1}
-.lights{position:absolute;left:0;right:0;top:100%;height:44px;pointer-events:none;z-index:-1;display:none;overflow:hidden}
-.winter .lights{display:block}
-.lights svg{display:block;width:100%;height:44px}
-.lights .bulb{animation:twinkle 3.2s ease-in-out infinite}
-@keyframes twinkle{0%,100%{opacity:.5}50%{opacity:1}}
-.winter-only{display:none}
-.winter .winter-only{display:block}
-.sprig{position:absolute;z-index:2;pointer-events:none;color:var(--forest);opacity:.85}
-.sprig.sp1{width:190px;right:-10px;top:-12px;transform:rotate(8deg)}
-.sprig.sp2{width:150px;left:-22px;bottom:30px;transform:rotate(-170deg) scaleX(-1);opacity:.6}
-@media (max-width:900px){.sprig.sp1{width:120px}.sprig.sp2{display:none}}
-.winter .hero{background:
-  radial-gradient(900px 560px at 88% 6%,#e3ebde,transparent 68%),
-  radial-gradient(640px 420px at 0% 96%,#f2e4df,transparent 70%),#f9f6ee}
-
+.img-missing{background:var(--green-100);min-height:160px}
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
-  *,*::before,*::after{animation:none!important;transition-duration:.01ms!important;transition-delay:0s!important}
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;transition-delay:0s!important}
   .js .reveal{opacity:1;transform:none}
-  .js .rv-img::after{display:none}
-  .js .rv-img img{transform:none}
 }
+
+/* Winter effects */
+#snow{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:80}
+#frost{position:fixed;inset:0;pointer-events:none;z-index:79;opacity:0;transition:opacity .9s ease;
+  background:radial-gradient(ellipse at center,transparent 52%,rgba(190,225,248,.3) 100%);
+  box-shadow:inset 0 0 50px rgba(255,255,255,.35),inset 0 0 160px rgba(160,205,240,.28)}
+.winter #frost{opacity:1}
+.winter .hero{background:
+  radial-gradient(900px 520px at 85% 8%,#d7eaf8,transparent 70%),
+  radial-gradient(700px 420px at 0% 100%,#e8f3fb,transparent 70%),
+  linear-gradient(180deg,#eef6fc,var(--cream))}
+.winter .hero-photo::before{background:#cfe4f3}
+.winter .site-header.scrolled{box-shadow:0 10px 30px -18px rgba(70,130,190,.5)}
+.lights{position:absolute;left:0;right:0;top:100%;height:46px;pointer-events:none;z-index:-1;display:none;overflow:hidden}
+.winter .lights{display:block}
+.lights svg{display:block;width:100%;height:46px;overflow:visible}
+.lights .bulb{animation:twinkle 2.4s ease-in-out infinite}
+@keyframes twinkle{0%,100%{opacity:.45}50%{opacity:1}}
+.snow-toggle{position:fixed;right:18px;bottom:82px;width:46px;height:46px;border-radius:50%;border:1.5px solid rgba(90,150,210,.5);background:linear-gradient(180deg,#fff,#e6f2fb);color:#3a78b0;font-size:1.3rem;line-height:1;cursor:pointer;box-shadow:0 8px 22px -10px rgba(60,120,180,.7);z-index:90;display:grid;place-items:center;transition:transform .2s,opacity .2s}
+.snow-toggle:hover{transform:scale(1.08)}
+.snow-toggle[aria-pressed="false"]{opacity:.65}
+@media (prefers-reduced-motion:reduce){.lights .bulb{animation:none}}
 </style>
 </head>
 <body>
 <a class="skip" href="#main">Към съдържанието</a>
 
-<!-- Собствена система от икони (единен стил: 1.6 щрих, заоблени краища, нежен розов акцент) -->
+<!-- SVG sprite -->
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <defs>
-    <symbol id="logo" viewBox="0 0 48 48">
-      <circle cx="24" cy="24" r="23" fill="#30483B"/>
-      <circle cx="24" cy="24" r="20.5" fill="none" stroke="#A8B9A0" stroke-width=".9" stroke-dasharray="1.5 2.6"/>
-      <path d="M24 9.5c8.2 0 14.2 5.2 14.2 12.2 0 6.4-4.6 10.6-10.8 11.5l-5.6 5.6v-5.4C14.200 32.200 9.800 27.900 9.800 21.700 9.800 14.700 15.800 9.500 24 9.500z" fill="#FAF8F2"/>
-      <g fill="#30483B"><rect x="16.800" y="19" width="2.600" height="6" rx="1.300"/><rect x="21.200" y="15.500" width="2.600" height="13" rx="1.300"/><rect x="25.600" y="17.500" width="2.600" height="9" rx="1.300"/><rect x="30" y="20.200" width="2.600" height="4.600" rx="1.300"/></g>
-      <circle cx="35.500" cy="12.500" r="2.200" fill="#EBDAD5"/>
-    </symbol>
-    <symbol id="i-diag" viewBox="0 0 24 24"><circle class="ac" cx="10" cy="10" r="5.600"/><circle cx="10" cy="10" r="6.500"/><path d="M15 15l5 5M6.800 10h1.600l1-2.200 1.600 4.400 1-2.200h1.200"/></symbol>
-    <symbol id="i-therapy" viewBox="0 0 24 24"><path class="ac" d="M5 7h14v9H10.500L7 19v-3H5z"/><path d="M4 5.500h16v11.500h-9.500L7 20.500V17H4z"/><path d="M12 14V9.500M12 10.500c-2.200 0-3.200-1.200-3.200-2.800 2.200 0 3.200 1 3.200 2.800zM12 10.500c2.200 0 3.200-1.200 3.200-2.800-2.200 0-3.200 1-3.200 2.800z"/></symbol>
-    <symbol id="i-parents" viewBox="0 0 24 24"><circle class="ac" cx="9" cy="8.500" r="3"/><circle cx="9" cy="8" r="3.200"/><path d="M3.200 19.500c.5-3.300 2.800-5.200 5.800-5.200s5.300 1.900 5.800 5.200"/><circle cx="17.400" cy="11.500" r="2.200"/><path d="M15.700 19.500c.3-2 1.400-3.300 3-3.700"/></symbol>
-    <symbol id="i-speech" viewBox="0 0 24 24"><circle class="ac" cx="19" cy="5.500" r="2.200"/><path d="M5 17v-3M9.500 17V11M14 17V8M18.500 17v-5"/><path d="M4 20.500h16"/></symbol>
-    <symbol id="i-comm" viewBox="0 0 24 24"><path class="ac" d="M4 6h10v6.500H8L5.500 15v-2.500H4z"/><path d="M3.500 4.500h11v8.500H8.500L5.500 15.800V13h-2z"/><path d="M10.500 14.500V16h5.500l2.500 2.300V16h2v-6.500h-4.500"/></symbol>
-    <symbol id="i-support" viewBox="0 0 24 24"><path class="ac" d="M12 14.500s-4-2.400-4-5.400a2.300 2.300 0 0 1 4-1.500 2.300 2.300 0 0 1 4 1.500c0 3-4 5.400-4 5.400z"/><path d="M12 14s-4.500-2.700-4.500-6A2.600 2.600 0 0 1 12 6.600 2.600 2.600 0 0 1 16.500 8c0 3.300-4.500 6-4.500 6z"/><path d="M3.500 15.500c2.500 3.600 6 5 8.500 5s6-1.400 8.500-5"/></symbol>
-    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5.500 4h3.300l1.700 4.300-2.200 1.400a10.500 10.500 0 0 0 5 5l1.400-2.200 4.300 1.700v3.300a2 2 0 0 1-2 2A15 15 0 0 1 3.500 6a2 2 0 0 1 2-2z"/></symbol>
-    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M4 7.500l8 5.800 8-5.800"/></symbol>
-    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s7-5.900 7-11.200a7 7 0 0 0-14 0C5 15.100 12 21 12 21z"/><circle class="ac" cx="12" cy="9.800" r="2.800"/><circle cx="12" cy="9.800" r="2.500"/></symbol>
-    <symbol id="i-clock" viewBox="0 0 24 24"><circle class="ac" cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="9"/><path d="M12 7v5.200l3.200 1.800"/></symbol>
-    <symbol id="i-fb" viewBox="0 0 24 24"><path d="M14 8.500h3V4.500h-3a4 4 0 0 0-4 4v2H7v4h3v6.500h4v-6.500h3l1-4h-4v-1.500a.5.5 0 0 1 .5-.5z"/></symbol>
-    <symbol id="i-up" viewBox="0 0 24 24"><path d="M12 19V5M5.500 11.500L12 5l6.500 6.500"/></symbol>
+    <symbol id="i-clip" viewBox="0 0 24 24"><rect x="5" y="4" width="14" height="17" rx="2.5"/><path d="M9 4.5h6M9 12l2 2 4-4M9 17h6"/></symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.5A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c.4-3.5 3-5.5 6-5.5s5.6 2 6 5.5"/><circle cx="17" cy="9" r="2.4"/><path d="M17.5 14.2c2 .3 3.2 1.9 3.5 4.3"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 5h16v11H10l-4 3.5V16H4z"/><path d="M8 9.5h8M8 12.5h5"/></symbol>
+    <symbol id="i-wave" viewBox="0 0 24 24"><path d="M3 12h2m3-4v8m4-11v14m4-10v6m4-3h-1"/></symbol>
+    <symbol id="i-hand" viewBox="0 0 24 24"><path d="M3 14l4-1 4 2h4a1.6 1.6 0 0 0 0-3.2H11l3-3a2.4 2.4 0 0 1 3.4 0L21 13v3l-5 4H9l-6-2z"/><path d="M12 7.2c-.6-1.2-2.8-1.4-3.4.3-.5 1.4 1 2.3 3.4 3.7 2.4-1.4 3.9-2.3 3.4-3.7-.6-1.7-2.8-1.5-3.4-.3z" transform="translate(0 -2) scale(1)"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A15 15 0 0 1 3 6a2 2 0 0 1 2-2z"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M4 7l8 6 8-6"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-11.5a7 7 0 0 0-14 0C5 14.800 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+    <symbol id="i-fb" viewBox="0 0 24 24"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v2H7v4h3v7h4v-7h3l1-4h-4V8.500A.5.5 0 0 1 14 8z"/></symbol>
+    <symbol id="i-up" viewBox="0 0 24 24"><path d="M12 19V5M5 12l7-7 7 7"/></symbol>
     <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
     <symbol id="i-l" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></symbol>
     <symbol id="i-r" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></symbol>
-    <symbol id="i-zoom" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.500"/><path d="M20 20l-4.400-4.400M11 8.500v5M8.500 11h5"/></symbol>
-    <symbol id="i-nav" viewBox="0 0 24 24"><path d="M4 11.500l16-7.500-7 16-2.200-6.800z"/></symbol>
-    <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 5.500A2.500 2.500 0 0 1 6.500 3H20v15H6.500A2.500 2.500 0 0 0 4 20.500z"/><path d="M4 20.500A2.500 2.500 0 0 0 6.500 23H20"/><circle class="ac" cx="12.500" cy="8.500" r="2"/></symbol>
-    <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3l1.700 5.300L19 10l-5.300 1.700L12 17l-1.700-5.300L5 10l5.300-1.700z"/><circle class="ac" cx="19" cy="18.500" r="2"/></symbol>
-    <symbol id="i-snow" viewBox="0 0 24 24"><path d="M12 3v18M4.200 7.500l15.600 9M19.800 7.500l-15.600 9M9.500 4.500L12 7l2.500-2.500M9.500 19.500L12 17l2.500 2.500"/></symbol>
-    <symbol id="leaf" viewBox="0 0 100 160"><path d="M50 158C48 120 49 70 50 8" fill="none" stroke="currentColor" stroke-width="2.500" stroke-linecap="round"/><path d="M50 120C22 118 10 98 8 74c26 2 42 20 42 46zM50 96c26-2 40-20 42-44-24 2-42 18-42 44zM50 62C30 58 22 44 22 26c20 2 30 14 28 36z" fill="currentColor" opacity=".55"/></symbol>
-    <symbol id="spruce" viewBox="0 0 200 90"><path d="M0 60C60 54 130 40 198 8" fill="none" stroke="currentColor" stroke-width="2.600" stroke-linecap="round"/><g fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round"><path d="M24 57l-8 22M24 57l8 22M24 57l-3 20M24 57l3 20M52 52l-8 24M52 52l8 24M52 52l-3 22M52 52l3 22M82 46l-8 26M82 46l8 26M82 46l-3 24M82 46l3 24M112 38l-8 26M112 38l8 26M112 38l-3 24M112 38l3 24M142 29l-7 24M142 29l7 24M142 29l-3 22M142 29l3 22M170 19l-6 20M170 19l6 20M170 19l-2 18M170 19l2 18"/></g><circle cx="40" cy="66" r="3.600" fill="#B9786F"/><circle cx="97" cy="50" r="3.600" fill="#B9786F"/><circle cx="154" cy="31" r="3.600" fill="#B9786F"/></symbol>
+    <symbol id="i-zoom" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.500"/><path d="M20 20l-4.500-4.500M11 8.500v5M8.500 11h5"/></symbol>
+    <symbol id="i-nav" viewBox="0 0 24 24"><path d="M4 11l16-7-7 16-2-7z"/></symbol>
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 5.500A2.500 2.500 0 0 1 6.500 3H20v15H6.500A2.500 2.500 0 0 0 4 20.500z"/><path d="M4 20.500A2.500 2.500 0 0 0 6.500 23H20M9 8h7"/></symbol>
+    <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3l1.800 5.200L19 10l-5.200 1.800L12 17l-1.800-5.200L5 10l5.200-1.800z"/><path d="M19 17v4M17 19h4"/></symbol>
   </defs>
 </svg>
 
 <header class="site-header" id="top">
   <div class="wrap nav">
     <a class="logo" href="#top" aria-label="Зайде Велишав – Логопедичен кабинет, начало">
-      <svg aria-hidden="true"><use href="#logo"/></svg>
+      <span class="logo-mark" aria-hidden="true">ЗВ</span>
       <span class="logo-text"><b>Зайде Велишав</b><span>Логопедичен кабинет</span></span>
     </a>
     <nav aria-label="Основна навигация" class="nav-right">
@@ -565,117 +417,90 @@ dialog.policy::backdrop{background:rgba(26,40,32,.6)}
         <li><a href="#kontakti">Контакти</a></li>
         <li class="menu-cta"><a href="#kontakti">Запази час</a></li>
       </ul>
-      <a class="btn btn-primary btn-sm" href="#kontakti">Запази час <span class="arr" aria-hidden="true">→</span></a>
+      <a class="btn btn-primary btn-sm" href="#kontakti">Запази час</a>
       <button class="burger" id="burger" aria-label="Отвори менюто" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
     </nav>
   </div>
-  <div class="lights" id="lights" aria-hidden="true"></div>
+<div class="lights" id="lights" aria-hidden="true"></div>
 </header>
 
 <main id="main">
 
 <!-- HERO -->
 <section class="hero" id="nachalo">
-  <svg class="decor leaf1" aria-hidden="true" viewBox="0 0 100 160"><use href="#leaf"/></svg>
-  <svg class="decor leaf2" aria-hidden="true" viewBox="0 0 100 160"><use href="#leaf"/></svg>
-  <svg class="decor wavebars" aria-hidden="true" viewBox="0 0 200 50"><g fill="currentColor"><rect x="4" y="14" width="6" height="36" rx="3"/><rect x="24" y="4" width="6" height="46" rx="3"/><rect x="44" y="20" width="6" height="30" rx="3"/><rect x="64" y="8" width="6" height="42" rx="3"/><rect x="84" y="24" width="6" height="26" rx="3"/><rect x="104" y="2" width="6" height="48" rx="3"/><rect x="124" y="18" width="6" height="32" rx="3"/><rect x="144" y="10" width="6" height="40" rx="3"/><rect x="164" y="26" width="6" height="24" rx="3"/><rect x="184" y="14" width="6" height="36" rx="3"/></g></svg>
-
   <div class="wrap hero-grid">
-    <div class="hero-copy">
+    <div>
       <span class="eyebrow reveal">Логопедичен кабинет · Гоце Делчев</span>
-      <h1 class="reveal" style="--d:.08s">Всяка дума е <em>малка крачка</em> към големия свят на <em>общуването.</em></h1>
-      <p class="lead reveal" style="--d:.18s">Индивидуална логопедична грижа, съобразена с нуждите на всяко дете и възрастен.</p>
-      <div class="hero-actions reveal" style="--d:.28s">
-        <a class="btn btn-primary" href="#kontakti">Запази час <span class="arr" aria-hidden="true">→</span></a>
+      <h1 class="reveal" style="--d:.08s">Всяка дума е <em>крачка напред.</em></h1>
+      <p class="lead reveal" style="--d:.16s">Професионална логопедична диагностика, консултиране и индивидуална терапия за деца и възрастни в Гоце Делчев.</p>
+      <div class="hero-actions reveal" style="--d:.24s">
+        <a class="btn btn-primary" href="#kontakti"><svg class="i"><use href="#i-clock"/></svg>Запази час</a>
         <a class="btn btn-ghost" href="#uslugi">Разгледай услугите</a>
       </div>
-      <ul class="hero-meta reveal" style="--d:.36s">
+      <ul class="hero-facts reveal" style="--d:.32s">
         <li><svg class="i"><use href="#i-pin"/></svg>ул. Струма №4, Гоце Делчев</li>
         <li><svg class="i"><use href="#i-phone"/></svg><a href="tel:+359892064516">0892 064 516</a></li>
       </ul>
     </div>
-    <div class="hero-visual">
-      <span class="blob b1" aria-hidden="true"></span>
-      <span class="blob b2" aria-hidden="true"></span>
-      <figure class="hero-photo rv-img reveal">
-        <img src="assets/images/830511433_122094182175505957_1926199864997317766_n.jpg" width="1506" height="2048" alt="Логопед Зайде Велишав пред входа на логопедичния кабинет на ул. Струма №4 в Гоце Делчев" fetchpriority="high" decoding="async">
+    <div class="hero-photo reveal" style="--d:.2s">
+      <figure>
+        <img src="830511433_122094182175505957_1926199864997317766_n.jpg" width="1506" height="2048" alt="Логопед Зайде Велишав пред входа на логопедичния кабинет на ул. Струма №4 в Гоце Делчев" fetchpriority="high" decoding="async">
       </figure>
-      <span class="float f1"><svg class="i"><use href="#i-diag"/></svg>Диагностика</span>
-      <span class="float f2"><svg class="i"><use href="#i-therapy"/></svg>Индивидуална терапия</span>
-      <span class="float f3"><svg class="i"><use href="#i-parents"/></svg>Деца и възрастни</span>
-      <div class="motto"><small>Девиз на кабинета</small>Където думите намират своя глас</div>
+      <div class="hero-badge"><small>Девиз на кабинета</small>Където думите намират своя глас</div>
     </div>
   </div>
 </section>
 
-<!-- ABOUT / TRUST -->
+<!-- ABOUT -->
 <section class="about" id="za-kabineta">
-  <div class="wave"><svg viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true"><path d="M0,48 C180,6 360,6 540,40 S900,86 1080,46 S1360,8 1440,30 V80 H0Z"/></svg></div>
   <div class="wrap about-grid">
     <div>
-      <span class="eyebrow reveal">За кабинета</span>
-      <h2 class="reveal">Място, в което <em>общуването</em> се развива.</h2>
-      <p class="lead reveal">Логопедичният кабинет на ул. „Струма“ е пространство за внимателна диагностика, ясен план за работа и индивидуална терапия за деца и за възрастни.</p>
-      <p class="reveal">Всеки човек има свой темп и свои цели. Затова работата започва с професионална оценка на речта, езика и комуникацията, а терапията се съобразява с възрастта, потребностите и интересите. Родителите са активни партньори: получават насоки и обратна връзка, за да подкрепят развитието и у дома.</p>
-      <div class="pillars">
-        <div class="pillar reveal"><svg class="i"><use href="#i-diag"/></svg><h3>Професионална диагностика</h3><p>Оценка на речта и езика като основа за ясен план.</p></div>
-        <div class="pillar reveal" style="--d:.08s"><svg class="i"><use href="#i-therapy"/></svg><h3>Индивидуален подход</h3><p>Работа, съобразена с възрастта и потребностите.</p></div>
-        <div class="pillar reveal" style="--d:.16s"><svg class="i"><use href="#i-parents"/></svg><h3>Родителите – партньори</h3><p>Насоки и обратна връзка за подкрепа и у дома.</p></div>
+      <div class="sec-head" style="margin-bottom:0">
+        <span class="eyebrow reveal">За кабинета</span>
+        <h2 class="reveal">Място, в което общуването се развива.</h2>
+        <p class="lead reveal">Логопедичният кабинет на ул. „Струма“ е пространство за внимателна диагностика, ясен план за работа и индивидуална терапия – за деца и за възрастни.</p>
+        <p class="reveal">Всеки човек има свой темп и свои цели. Затова работата започва с професионална оценка на речта, езика и комуникацията, а след това терапията се съобразява с възрастта, потребностите и интересите на човека. Родителите са активни партньори в процеса – получават насоки и обратна връзка, за да могат да подкрепят развитието и у дома.</p>
       </div>
-      <p class="signature reveal">„Където думите намират своя глас.“</p>
+      <div class="pillars">
+        <div class="pillar reveal"><svg class="i"><use href="#i-clip"/></svg><div><h3>Професионална диагностика</h3><p>Преглед на речевото и езиковото развитие като основа за ясен план.</p></div></div>
+        <div class="pillar reveal" style="--d:.08s"><svg class="i"><use href="#i-heart"/></svg><div><h3>Индивидуален подход</h3><p>Работа, съобразена с възрастта, интересите и потребностите на всеки.</p></div></div>
+        <div class="pillar reveal" style="--d:.16s"><svg class="i"><use href="#i-users"/></svg><div><h3>Партньорство с родителите</h3><p>Насоки и обратна връзка, за да продължи подкрепата и у дома.</p></div></div>
+      </div>
+      <p class="quote reveal">„Където думите намират своя глас.“</p>
     </div>
-    <aside class="hours reveal" aria-labelledby="hours-title">
+    <aside class="hours-card reveal" aria-labelledby="hours-title">
       <h3 id="hours-title">Работно време</h3>
       <dl>
         <div><dt>Понеделник – Петък</dt><dd>09:00 – 20:00 ч.</dd></div>
         <div><dt>Събота</dt><dd>09:00 – 17:00 ч.</dd></div>
         <div><dt>Неделя</dt><dd class="off">Почивен ден</dd></div>
       </dl>
-      <p class="addr"><svg class="i"><use href="#i-pin"/></svg><span>ул. Струма №4,<br>Гоце Делчев</span></p>
-      <a class="btn btn-light" href="tel:+359892064516"><svg class="i"><use href="#i-phone"/></svg>0892 064 516</a>
+      <p style="font-size:.95rem">Записване на час:</p>
+      <a class="btn btn-primary" href="tel:+359892064516"><svg class="i"><use href="#i-phone"/></svg>0892 064 516</a>
     </aside>
   </div>
 </section>
 
 <!-- SERVICES -->
 <section class="services" id="uslugi">
-  <div class="wave"><svg viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true"><path d="M0,30 C240,80 480,80 720,40 S1200,0 1440,44 V80 H0Z"/></svg></div>
   <div class="wrap">
     <div class="sec-head center">
       <span class="eyebrow reveal">Услуги</span>
-      <h2 class="reveal">Подкрепа във всяка стъпка на <em>говоренето</em></h2>
-      <p class="lead reveal">Натиснете върху услуга, за да разберете повече. След първоначалната консултация се определя какво е най-подходящо за вас.</p>
+      <h2 class="reveal">Подкрепа във всяка стъпка на говоренето и общуването</h2>
+      <p class="lead reveal">Всеки случай е различен. След първоначалната консултация се определя какво е най-подходящо за детето или възрастния.</p>
     </div>
-    <div class="bento">
-      <article class="svc wide s1 reveal">
-        <button class="svc-btn" type="button" aria-expanded="false" aria-controls="m1"><div class="svc-ico"><svg class="i"><use href="#i-diag"/></svg></div><h3>Логопедична диагностика</h3><p class="svc-sum">Оценка на речта, езика и комуникативните умения – силните страни и областите за подкрепа.</p><span class="svc-plus" aria-hidden="true"></span></button>
-        <div class="svc-more" id="m1"><div><div class="svc-more-in"><p>Първата стъпка е внимателна оценка на речта, езика и комуникацията – разговор, наблюдение и подходящи задачи според възрастта. Така се вижда какво върви добре и къде е нужна подкрепа.</p><a class="btn btn-light" href="#kontakti" data-topic="логопедична диагностика">Запитай за диагностика</a></div></div></div>
-      </article>
-      <article class="svc wide s2 reveal" style="--d:.08s">
-        <button class="svc-btn" type="button" aria-expanded="false" aria-controls="m2"><div class="svc-ico"><svg class="i"><use href="#i-therapy"/></svg></div><h3>Индивидуална логопедична терапия</h3><p class="svc-sum">Планирани занимания един към един, съобразени с възрастта, целите и интересите.</p><span class="svc-plus" aria-hidden="true"></span></button>
-        <div class="svc-more" id="m2"><div><div class="svc-more-in"><p>Работи се по индивидуален план чрез игри, упражнения и практически дейности. Развитието се проследява периодично, а целите се съобразяват с човека.</p><a class="btn btn-primary" href="#kontakti" data-topic="индивидуална логопедична терапия">Запитай за терапия</a></div></div></div>
-      </article>
-      <article class="svc reveal">
-        <button class="svc-btn" type="button" aria-expanded="false" aria-controls="m3"><div class="svc-ico"><svg class="i"><use href="#i-parents"/></svg></div><h3>Консултиране на родители</h3><p class="svc-sum">Разбираеми обяснения и насоки за работа вкъщи.</p><span class="svc-plus" aria-hidden="true"></span></button>
-        <div class="svc-more" id="m3"><div><div class="svc-more-in"><p>Получавате ясни обяснения за това, което виждате при детето, насоки за занимания вкъщи и обратна връзка. Родителят е част от процеса.</p><a class="btn btn-soft" href="#kontakti" data-topic="консултиране на родители">Запитай</a></div></div></div>
-      </article>
-      <article class="svc s4 reveal" style="--d:.08s">
-        <button class="svc-btn" type="button" aria-expanded="false" aria-controls="m4"><div class="svc-ico"><svg class="i"><use href="#i-speech"/></svg></div><h3>Развитие на речта и езиковите умения</h3><p class="svc-sum">Произношение, речник, изграждане на изречения и разбиране.</p><span class="svc-plus" aria-hidden="true"></span></button>
-        <div class="svc-more" id="m4"><div><div class="svc-more-in"><p>Подкрепа за произношението, обогатяването на речника, построяването на изречения и разбирането на говор – стъпка по стъпка.</p><a class="btn btn-primary" href="#kontakti" data-topic="развитие на речта и езиковите умения">Запитай</a></div></div></div>
-      </article>
-      <article class="svc reveal" style="--d:.16s">
-        <button class="svc-btn" type="button" aria-expanded="false" aria-controls="m5"><div class="svc-ico"><svg class="i"><use href="#i-comm"/></svg></div><h3>Комуникативни умения</h3><p class="svc-sum">По-уверено изразяване на нужди, мисли и чувства.</p><span class="svc-plus" aria-hidden="true"></span></button>
-        <div class="svc-more" id="m5"><div><div class="svc-more-in"><p>Работа върху начина, по който изразяваме нужди и мисли, водим диалог и общуваме с другите – при деца и възрастни.</p><a class="btn btn-soft" href="#kontakti" data-topic="комуникативни умения">Запитай</a></div></div></div>
-      </article>
-      <article class="svc wide s6 reveal">
-        <button class="svc-btn" type="button" aria-expanded="false" aria-controls="m6"><div class="svc-ico"><svg class="i"><use href="#i-support"/></svg></div><h3>Терапевтична подкрепа за деца и възрастни</h3><p class="svc-sum">Спокойна и уважителна среда за хора на различна възраст.</p><span class="svc-plus" aria-hidden="true"></span></button>
-        <div class="svc-more" id="m6"><div><div class="svc-more-in"><p>Темпото се съобразява с човека. Кабинетът работи както с деца, така и с възрастни, които искат да подобрят говора и комуникацията си.</p><a class="btn btn-primary" href="#kontakti" data-topic="терапевтична подкрепа">Запитай</a></div></div></div>
-      </article>
+    <div class="cards">
+      <article class="card reveal"><div class="ico"><svg class="i"><use href="#i-clip"/></svg></div><h3>Логопедична диагностика</h3><p>Оценка на речта, езика и комуникативните умения, която показва силните страни и областите, в които е нужна подкрепа.</p></article>
+      <article class="card reveal" style="--d:.07s"><div class="ico"><svg class="i"><use href="#i-heart"/></svg></div><h3>Индивидуална логопедична терапия</h3><p>Планирани занимания един към един, съобразени с възрастта, целите и интересите – чрез игри, упражнения и практически дейности.</p></article>
+      <article class="card reveal" style="--d:.14s"><div class="ico"><svg class="i"><use href="#i-users"/></svg></div><h3>Консултиране на родители</h3><p>Разбираеми обяснения, насоки за работа вкъщи и място за въпросите и притесненията на семейството.</p></article>
+      <article class="card reveal"><div class="ico"><svg class="i"><use href="#i-chat"/></svg></div><h3>Развитие на речта и езиковите умения</h3><p>Подкрепа при изграждане на речник, изреждане на мисли, разбиране на казаното и правилно произношение.</p></article>
+      <article class="card reveal" style="--d:.07s"><div class="ico"><svg class="i"><use href="#i-wave"/></svg></div><h3>Работа върху комуникативните умения</h3><p>Развиване на умения за изразяване на нужди и мисли и за по-уверено общуване с околните.</p></article>
+      <article class="card reveal" style="--d:.14s"><div class="ico"><svg class="i"><use href="#i-hand"/></svg></div><h3>Терапевтична подкрепа за деца и възрастни</h3><p>Спокойна и уважителна среда за хора на различна възраст, които искат да подобрят говора и комуникацията си.</p></article>
     </div>
     <div class="extra reveal">
       <b>Още от табелата на кабинета</b>
       <ul>
-        <li>Диагностика и консултиране</li>
+        <li>Логопедична диагностика и консултиране</li>
         <li>Орофациална миофункционална терапия (ОМТ)</li>
         <li>Артикулационна терапия</li>
         <li>Ранна езикова интервенция</li>
@@ -685,42 +510,16 @@ dialog.policy::backdrop{background:rgba(26,40,32,.6)}
   </div>
 </section>
 
-<!-- PROCESS -->
-<section class="process" id="kak-rabotim">
-  <div class="wave"><svg viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true"><path d="M0,40 C200,0 400,0 640,36 S1100,80 1440,24 V80 H0Z"/></svg></div>
-  <div class="wrap process-grid">
-    <div>
-      <span class="eyebrow reveal">Как работим</span>
-      <h2 class="reveal">Ясен път, <em>стъпка по стъпка.</em></h2>
-      <p class="lead reveal" style="margin-bottom:2rem">Така работи логопедът – индивидуално, с план и с постоянна връзка с родителите.</p>
-      <ol class="steps">
-        <li class="reveal"><h3>Индивидуална работа с всяко дете</h3><p>Логопедът се съобразява с възрастта, потребностите и интересите на детето и създава подкрепяща среда.</p></li>
-        <li class="reveal"><h3>Индивидуален план</h3><p>След първоначална оценка се определят целите, методите и дейностите, подходящи за детето.</p></li>
-        <li class="reveal"><h3>Обратна връзка с родителите</h3><p>След занимания родителите получават информация за напредъка и насоки за работа вкъщи.</p></li>
-        <li class="reveal"><h3>Разнообразни методи и материали</h3><p>Терапията се провежда чрез игри, упражнения и практически дейности.</p></li>
-        <li class="reveal"><h3>Проследяване на развитието</h3><p>Периодично се оценява напредъкът на речевите и езиковите умения и при нужда планът се адаптира.</p></li>
-      </ol>
-    </div>
-    <div class="process-visual reveal">
-      <button class="zoomable rv-img reveal" type="button" data-lightbox data-cap="Как работи логопедът?" aria-label="Увеличи инфографиката „Как работи логопедът“">
-        <img src="assets/images/840094544_122098726887505957_6529504378734559258_n.jpg" width="1024" height="1536" loading="lazy" decoding="async" alt="Инфографика: как работи логопедът – индивидуален подход, план, обратна връзка, методи и проследяване">
-        <span class="zoom-hint"><svg class="i"><use href="#i-zoom"/></svg>Увеличи</span>
-      </button>
-    </div>
-  </div>
-</section>
-
 <!-- PARENTS -->
 <section class="parents" id="za-roditeli">
-  <div class="wave"><svg viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true"><path d="M0,34 C260,84 520,70 760,38 S1220,-6 1440,40 V80 H0Z"/></svg></div>
   <div class="wrap parents-grid">
-    <button class="zoomable rv-img reveal" type="button" data-lightbox data-cap="10 признака, при които е добре да се консултирате с логопед" aria-label="Отвори инфографиката „10 признака, при които е добре да се консултирате с логопед“ в пълен размер">
-      <img src="assets/images/825351692_122096183427505957_8055501062858035311_n.jpg" width="1024" height="1536" loading="lazy" decoding="async" alt="Инфографика: 10 признака, при които е добре да се консултирате с логопед">
+    <button class="zoomable reveal" type="button" data-lightbox aria-label="Отвори инфографиката „10 признака, при които е добре да се консултирате с логопед“ в пълен размер">
+      <img src="825351692_122096183427505957_8055501062858035311_n.jpg" width="1024" height="1536" loading="lazy" decoding="async" alt="Инфографика: 10 признака, при които е добре да се консултирате с логопед">
       <span class="zoom-hint"><svg class="i"><use href="#i-zoom"/></svg>Увеличи</span>
     </button>
     <div>
       <span class="eyebrow reveal">За родители</span>
-      <h2 class="reveal">Кога е подходящо да <em>потърсим логопед?</em></h2>
+      <h2 class="reveal">Кога е подходящо да потърсим логопед?</h2>
       <p class="lead reveal">Ранната консултация може да направи голяма разлика в развитието на детето. Ето признаците, при които е добре да поговорите със специалист:</p>
       <ol class="signs reveal">
         <li>Детето не проговаря според възрастта си</li>
@@ -735,192 +534,169 @@ dialog.policy::backdrop{background:rgba(26,40,32,.6)}
         <li>Родителят има притеснение</li>
       </ol>
       <div class="callout reveal">
-        <p><b>Не чакайте затрудненията да се задълбочат.</b> Ако нещо в речевото развитие на детето Ви притеснява, това е достатъчна причина за консултация. Тези признаци не са диагноза – само логопед след оценка може да прецени дали е нужна терапия.</p>
+        <p><b>Не чакайте затрудненията да се задълбочат.</b> Ако нещо в речевото развитие на детето Ви притеснява, това е достатъчна причина за консултация със специалист. Тези признаци не са диагноза – само логопед след оценка може да прецени дали е нужна терапия.</p>
       </div>
-      <p style="margin-top:24px" class="reveal"><a class="btn btn-primary" href="#kontakti" data-topic="консултация за моето дете">Запазете консултация <span class="arr" aria-hidden="true">→</span></a></p>
+      <p style="margin-top:22px" class="reveal"><a class="btn btn-primary" href="#kontakti">Запазете консултация</a></p>
     </div>
   </div>
 </section>
 
-<!-- EDUCATION CENTER -->
-<section class="edu" id="obrazovatelen-tsentar">
-  <div class="wave"><svg viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true"><path d="M0,44 C220,4 480,0 720,36 S1180,84 1440,30 V80 H0Z"/></svg></div>
+<!-- TOPICS -->
+<section class="topics" id="temi">
   <div class="wrap">
     <div class="sec-head">
-      <span class="eyebrow reveal">Образователен център</span>
-      <h2 class="reveal">Накратко за <em>важното</em></h2>
-      <p class="lead reveal">Образователни материали за родители, подредени по теми. Те не заместват оценка от специалист и не са медицинска диагноза.</p>
+      <span class="eyebrow reveal">Терапевтични теми</span>
+      <h2 class="reveal">Накратко за важното</h2>
+      <p class="lead reveal">Образователни материали за родители. Те не заместват оценка от специалист и не са медицинска диагноза.</p>
     </div>
-    <div class="tabs reveal" role="tablist" aria-label="Категории">
-      <button class="tab" role="tab" aria-selected="true" data-filter="all">Всички</button>
-      <button class="tab" role="tab" aria-selected="false" data-filter="speech">Реч и език</button>
-      <button class="tab" role="tab" aria-selected="false" data-filter="mouth">Език и устна кухина</button>
-      <button class="tab" role="tab" aria-selected="false" data-filter="breath">Дишане</button>
-      <button class="tab" role="tab" aria-selected="false" data-filter="work">Как работим</button>
-    </div>
-    <div class="edu-grid" id="edu-grid">
-      <article class="edu-card" data-cat="speech">
-        <button class="zoomable rv-img" type="button" data-lightbox data-cap="Езиково развитие и логопедична диагностика" aria-label="Увеличи изображението: езиково развитие">
-          <img src="assets/images/843167950_122101157637505957_7179445398443110430_n.jpg" width="1024" height="1536" loading="lazy" decoding="async" alt="Карта: логопедите са основните специалисти, които диагностицират разстройство на езиковото развитие">
+
+    <article class="topic">
+      <div class="topic-media reveal">
+        <button class="zoomable" type="button" data-lightbox aria-label="Увеличи изображението: Езиково развитие">
+          <img src="843167950_122101157637505957_7179445398443110430_n.jpg" width="1024" height="1536" loading="lazy" decoding="async" alt="Карта: логопедите са основните специалисти, които диагностицират разстройство на езиковото развитие">
           <span class="zoom-hint"><svg class="i"><use href="#i-zoom"/></svg>Увеличи</span>
         </button>
-        <div class="edu-body"><span class="tag">Реч и език</span><h3>Признаци за затруднения в речевото развитие</h3><p>Логопедите оценяват езиковото и речевото развитие. Ако детето говори по-малко, по-неясно или по-трудно от връстниците си, консултацията е първата стъпка към яснота.</p></div>
-      </article>
-      <article class="edu-card" data-cat="mouth">
-        <button class="zoomable rv-img" type="button" data-lightbox data-cap="Подезична връзка (езична юздичка)" aria-label="Увеличи изображението: подезична връзка">
-          <img src="assets/images/867617111_122113139481505957_6116685610522042437_n.jpg" width="1536" height="1024" loading="lazy" decoding="async" alt="Илюстрация на подезична връзка (езична юздичка) с различна степен на ограничение на подвижността на езика">
+      </div>
+      <div class="reveal" style="--d:.1s">
+        <div class="num">01</div>
+        <h3>Признаци за затруднения в речевото развитие</h3>
+        <p>Логопедите са специалистите, които оценяват езиковото и речевото развитие. Ако детето говори по-малко, по-неясно или по-трудно от връстниците си, или ако Ви притеснява нещо, не е нужно да чакате – консултацията е първата стъпка към яснота.</p>
+        <a class="btn btn-soft btn-sm" href="#za-roditeli">Виж 10-те признака</a>
+      </div>
+    </article>
+
+    <article class="topic">
+      <div class="topic-media wide reveal">
+        <button class="zoomable" type="button" data-lightbox aria-label="Увеличи изображението: Подезична връзка">
+          <img src="867617111_122113139481505957_6116685610522042437_n.jpg" width="1536" height="1024" loading="lazy" decoding="async" alt="Илюстрация на подезична връзка (езична юздичка) с различна степен на ограничение на подвижността на езика">
           <span class="zoom-hint"><svg class="i"><use href="#i-zoom"/></svg>Увеличи</span>
         </button>
-        <div class="edu-body"><span class="tag">Език и устна кухина</span><h3>Подезична връзка</h3><p>Късата подезична връзка може да ограничава подвижността на езика и понякога се отразява на хранене или произношение. Изображението е илюстративно – оценката се прави от специалист.</p></div>
-      </article>
-      <article class="edu-card" data-cat="mouth breath">
-        <button class="zoomable rv-img" type="button" data-lightbox data-cap="Признаци за миофункционална терапия" aria-label="Увеличи изображението: миофункционална терапия">
-          <img src="assets/images/843658764_122102347767505957_2489216622927851931_n.jpg" width="1024" height="1536" loading="lazy" decoding="async" alt="Инфографика: признаци, че детето може да има нужда от миофункционална терапия">
+      </div>
+      <div class="reveal" style="--d:.1s">
+        <div class="num">02</div>
+        <h3>Подезична връзка</h3>
+        <p>Подезичната връзка (езичната юздичка) е малка гънка под езика. Когато е къса, подвижността на езика може да е ограничена, което понякога се отразява на хранене, произношение или движенията на езика. Изображението е илюстративно. Оценката на подвижността на езика се прави от специалист.</p>
+      </div>
+    </article>
+
+    <article class="topic">
+      <div class="topic-media wide reveal">
+        <button class="zoomable" type="button" data-lightbox aria-label="Увеличи изображението: Дишане с уста и нос">
+          <img src="858161071_122109503469505957_2907817655272103636_n.jpg" width="1536" height="1024" loading="lazy" decoding="async" alt="Сравнение на дишане с уста и дишане с нос – външни белези и стойка">
           <span class="zoom-hint"><svg class="i"><use href="#i-zoom"/></svg>Увеличи</span>
         </button>
-        <div class="edu-body"><span class="tag">Език и устна кухина</span><h3>Миофункционална терапия</h3><p>Насочена е към функцията на езика и мускулите около устата. Дишане с отворена уста, нарушена артикулация и вредни навици са сред поводите за консултация. Орофациалната миофункционална терапия (ОМТ) е сред услугите на табелата на кабинета.</p></div>
-      </article>
-      <article class="edu-card" data-cat="breath">
-        <button class="zoomable rv-img" type="button" data-lightbox data-cap="Дишане с уста и нос" aria-label="Увеличи изображението: дишане с уста и нос">
-          <img src="assets/images/858161071_122109503469505957_2907817655272103636_n.jpg" width="1536" height="1024" loading="lazy" decoding="async" alt="Сравнение на дишане с уста и дишане с нос – външни белези и стойка">
+      </div>
+      <div class="reveal" style="--d:.1s">
+        <div class="num">03</div>
+        <h3>Дишане с уста и нос</h3>
+        <p>Начинът на дишане е свързан с позицията на езика, стойката и развитието на лицевата мускулатура. Хъркане, уморен вид и постоянно отворена уста са сигнали, които си струва да обсъдите със специалист.</p>
+      </div>
+    </article>
+
+    <article class="topic">
+      <div class="topic-media reveal">
+        <button class="zoomable" type="button" data-lightbox aria-label="Увеличи изображението: Миофункционална терапия">
+          <img src="843658764_122102347767505957_2489216622927851931_n.jpg" width="1024" height="1536" loading="lazy" decoding="async" alt="Инфографика: признаци, че детето може да има нужда от миофункционална терапия">
           <span class="zoom-hint"><svg class="i"><use href="#i-zoom"/></svg>Увеличи</span>
         </button>
-        <div class="edu-body"><span class="tag">Дишане</span><h3>Дишане с уста и нос</h3><p>Начинът на дишане е свързан с позицията на езика, стойката и развитието на лицевата мускулатура. Хъркане, уморен вид и постоянно отворена уста са сигнали, които си струва да обсъдите със специалист.</p></div>
-      </article>
-      <article class="edu-card" data-cat="work">
-        <button class="zoomable rv-img" type="button" data-lightbox data-cap="Как работи логопедът?" aria-label="Увеличи изображението: как работи логопедът">
-          <img src="assets/images/840094544_122098726887505957_6529504378734559258_n.jpg" width="1024" height="1536" loading="lazy" decoding="async" alt="Инфографика: как работи логопедът">
+      </div>
+      <div class="reveal" style="--d:.1s">
+        <div class="num">04</div>
+        <h3>Миофункционална терапия</h3>
+        <p>Миофункционалната терапия е насочена към функцията на езика и мускулите около устата. Дишане с отворена уста, нарушена артикулация, вредни навици (смучене на пръст или устна) и проблеми със захапката са сред поводите да потърсите консултация.</p>
+        <p style="font-size:.92rem">Орофациална миофункционална терапия (ОМТ) е сред услугите, посочени на табелата на кабинета.</p>
+      </div>
+    </article>
+
+    <article class="topic">
+      <div class="topic-media reveal">
+        <button class="zoomable" type="button" data-lightbox aria-label="Увеличи изображението: Как работи логопедът">
+          <img src="840094544_122098726887505957_6529504378734559258_n.jpg" width="1024" height="1536" loading="lazy" decoding="async" alt="Инфографика: как работи логопедът – индивидуален подход, план, обратна връзка с родителите, методи и проследяване">
           <span class="zoom-hint"><svg class="i"><use href="#i-zoom"/></svg>Увеличи</span>
         </button>
-        <div class="edu-body"><span class="tag">Как работим</span><h3>Как работи логопедът?</h3><p>Индивидуален подход, индивидуален план, обратна връзка с родителите, разнообразни методи и периодично проследяване на развитието – накратко в една инфографика.</p></div>
-      </article>
-    </div>
-    <p class="disclaimer reveal">Материалите са с образователна цел. При притеснения се обърнете към логопед или лекар за преценка.</p>
+      </div>
+      <div class="reveal" style="--d:.1s">
+        <div class="num">05</div>
+        <h3>Как работи логопедът?</h3>
+        <ul style="padding-left:1.1em;margin:0 0 1em">
+          <li>Работи индивидуално с всяко дете.</li>
+          <li>Изготвя индивидуален план след първоначална оценка.</li>
+          <li>Поддържа обратна връзка с родителите.</li>
+          <li>Използва разнообразни методи и материали – игри, упражнения и практически дейности.</li>
+          <li>Периодично проследява развитието на речевите и езиковите умения.</li>
+        </ul>
+      </div>
+    </article>
   </div>
 </section>
 
 <!-- PROFESSIONAL DEVELOPMENT -->
 <section class="dev" id="razvitie">
-  <div class="wave"><svg viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true"><path d="M0,30 C180,80 420,80 700,44 S1200,-4 1440,38 V80 H0Z"/></svg></div>
-  <div class="wrap">
-    <div class="dev-top">
-      <div>
-        <span class="eyebrow reveal">Квалификация и професионално развитие</span>
-        <h2 class="reveal">Постоянно развитие. <em>По-добра подкрепа.</em></h2>
-        <p class="lead reveal">В кабинета са изложени дипломи за висше образование и сертификати от обучения и конференции в областта на логопедията, дислексията, невропсихологията и работата с деца.</p>
-        <p class="small reveal">Снимката е от стената в кабинета. Натиснете върху нея, за да я разгледате в пълен размер. Подробности за специалностите на дипломите могат да бъдат добавени, когато бъдат потвърдени.</p>
-      </div>
-      <button class="zoomable rv-img reveal" type="button" data-lightbox data-cap="Дипломи и сертификати в кабинета" aria-label="Увеличи снимката с дипломите и сертификатите в кабинета">
-        <img src="assets/images/sertifikati-kabinet.jpg" width="2048" height="1365" loading="lazy" decoding="async" alt="Стена в кабинета с рамкирани дипломи за висше образование и сертификати за участие в обучения и конференции">
-        <span class="zoom-hint"><svg class="i"><use href="#i-zoom"/></svg>Увеличи</span>
-      </button>
+  <div class="wrap dev-grid">
+    <div>
+      <span class="eyebrow reveal">Професионално развитие</span>
+      <h2 class="reveal">Постоянно развитие. По-добра подкрепа.</h2>
+      <p class="lead reveal">В профила на кабинета във Facebook се споделя информация за професионални обучения, с които специалистът надгражда знанията си в работата с деца.</p>
+      <p class="small reveal">Подробности за обучения, дати и сертификати ще бъдат добавени, когато бъдат потвърдени от специалиста.</p>
     </div>
-
-    <div class="quals">
-      <figure class="qual-fig reveal" style="margin:0">
-        <button class="zoomable rv-img" type="button" data-lightbox data-cap="Сертификат – Детска невропсихология, Модул 6 (21–22 ноември 2026 г., 16 часа)" aria-label="Увеличи сертификата за обучение по детска невропсихология">
-          <img src="assets/images/sertifikat-nevropsihologia.jpg" width="1331" height="1182" loading="lazy" decoding="async" alt="Сертификат за участие в обучение „Детска невропсихология“, Модул 6, 21–22 ноември 2026 г., 16 часа, до учебник „Невропсихология“">
-          <span class="zoom-hint"><svg class="i"><use href="#i-zoom"/></svg>Увеличи</span>
-        </button>
-        <figcaption class="cap">Най-новият сертификат – ноември 2026 г.</figcaption>
-      </figure>
-      <article class="qual hl reveal"><span class="qd">Висше образование</span><h3>Две дипломи за висше образование</h3><p>Дипломите са изложени в кабинета (виж снимката горе).</p></article>
-      <article class="qual reveal" style="--d:.06s"><span class="qd">21–22 ноември 2026 · 16 часа</span><h3>Детска невропсихология – Модул 6</h3><p>Заекване на развитието: етиология, патофизиология, диагностика и терапия (невропсихологична перспектива). Сертификат от КА Актив ЕООД и проф. д-р Иванка Асенова.</p></article>
-      <article class="qual reveal"><span class="qd">27 юни 2026</span><h3>Дислексия – разбиране, развитие, потенциал</h3><p>Сертификат за участие в обучение.</p></article>
-      <article class="qual reveal" style="--d:.06s"><span class="qd">16 май 2026</span><h3>Dyslexia – From Prognosis to Treatment</h3><p>Отворен уебинар на Dyslexia Centers за теста и метода на Павлидис (Pavlidis Test &amp; Method). Certificate of Attendance.</p></article>
-      <article class="qual reveal"><span class="qd">20–21 март 2026</span><h3>Конференция „Приложна логопедия“</h3><p>Удостоверение за участие в работата на конференцията Логопедия+ 2026.</p></article>
-      <article class="qual reveal" style="--d:.06s"><span class="qd">Сертификати за участие</span><h3>Ефективна логопедична подкрепа при неговорещи деца</h3><p>Практически подходи, стратегии и методи за работа с неговорещи деца.</p></article>
-      <article class="qual reveal"><span class="qd">Теоретико-практически курс</span><h3>Рано ортодонтско лечение и миофункционална терапия</h3><p>Сертификат, издаден от д-р Иван Горялов.</p></article>
-      <article class="qual reveal" style="--d:.06s"><span class="qd">Конференция</span><h3>Игровият подход в детската градина и началното образование</h3><p>Сертификат от WitKid и Академия за родители, гр. София.</p></article>
-      <article class="qual reveal"><span class="qd">Онлайн обучение · 2 часа</span><h3>Късно проговарящото дете</h3><p>Сертификат от Логопедичен център „Логознайко“.</p></article>
-      <article class="qual reveal" style="--d:.06s"><span class="qd">Споделено във Facebook</span><h3>Beyond the Surface of Behavior</h3><p>Професионално обучение, за което има публикация в страницата на кабинета.</p></article>
-      <article class="qual reveal"><span class="qd">Споделено във Facebook</span><h3>Обучение на ABA Bloom</h3><p>Обучение, организирано от ABA Bloom, споменато в публикациите на кабинета.</p></article>
+    <div class="dev-list">
+      <div class="dev-item reveal"><svg class="i"><use href="#i-book"/></svg><div><h3>Beyond the Surface of Behavior</h3><p>Професионално обучение, за което има публикация в страницата на кабинета.</p></div></div>
+      <div class="dev-item reveal" style="--d:.08s"><svg class="i"><use href="#i-spark"/></svg><div><h3>Обучение на ABA Bloom</h3><p>Обучение, организирано от ABA Bloom, споменато в публикациите на кабинета.</p></div></div>
     </div>
   </div>
 </section>
 
 <!-- GALLERY -->
 <section class="gallery" id="galeria">
-  <div class="wave"><svg viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true"><path d="M0,48 C240,0 480,0 720,40 S1200,84 1440,28 V80 H0Z"/></svg></div>
   <div class="wrap">
     <div class="sec-head center">
       <span class="eyebrow reveal">Галерия</span>
-      <h2 class="reveal">Кабинетът и <em>полезни материали</em></h2>
+      <h2 class="reveal">Кабинетът и полезни материали</h2>
       <p class="lead reveal">Натиснете върху изображение, за да го разгледате в пълен размер.</p>
     </div>
     <div class="masonry">
-      <button class="shot reveal" type="button" data-lightbox data-cap="Входът на кабинета – ул. „Струма“ №4" aria-label="Отвори: входът на кабинета">
-        <img src="assets/images/830511433_122094182175505957_1926199864997317766_n.jpg" width="1506" height="2048" loading="lazy" decoding="async" alt="Входът на логопедичния кабинет на ул. Струма №4 с табела, услуги и работно време">
+      <button class="shot reveal" type="button" data-lightbox aria-label="Отвори: Входът на кабинета">
+        <img src="830511433_122094182175505957_1926199864997317766_n.jpg" width="1506" height="2048" loading="lazy" decoding="async" alt="Входът на логопедичния кабинет на ул. Струма №4 с табела, услуги и работно време">
         <figcaption>Входът на кабинета – ул. „Струма“ №4</figcaption>
       </button>
-      <button class="shot reveal" type="button" data-lightbox data-cap="10 признака, при които е добре да се консултирате с логопед" aria-label="Отвори: 10 признака">
-        <img src="assets/images/825351692_122096183427505957_8055501062858035311_n.jpg" width="1024" height="1536" loading="lazy" decoding="async" alt="Инфографика: 10 признака, при които е добре да се консултирате с логопед">
+      <button class="shot reveal" type="button" data-lightbox aria-label="Отвори: 10 признака">
+        <img src="825351692_122096183427505957_8055501062858035311_n.jpg" width="1024" height="1536" loading="lazy" decoding="async" alt="Инфографика: 10 признака, при които е добре да се консултирате с логопед">
         <figcaption>10 признака, при които е добре да се консултирате с логопед</figcaption>
       </button>
-      <button class="shot reveal" type="button" data-lightbox data-cap="Как работи логопедът?" aria-label="Отвори: как работи логопедът">
-        <img src="assets/images/840094544_122098726887505957_6529504378734559258_n.jpg" width="1024" height="1536" loading="lazy" decoding="async" alt="Инфографика: как работи логопедът">
+      <button class="shot reveal" type="button" data-lightbox aria-label="Отвори: Как работи логопедът">
+        <img src="840094544_122098726887505957_6529504378734559258_n.jpg" width="1024" height="1536" loading="lazy" decoding="async" alt="Инфографика: как работи логопедът">
         <figcaption>Как работи логопедът?</figcaption>
       </button>
-      <button class="shot reveal" type="button" data-lightbox data-cap="Подезична връзка (езична юздичка)" aria-label="Отвори: подезична връзка">
-        <img src="assets/images/867617111_122113139481505957_6116685610522042437_n.jpg" width="1536" height="1024" loading="lazy" decoding="async" alt="Илюстрация на подезична връзка с три степени на подвижност на езика">
+      <button class="shot reveal" type="button" data-lightbox aria-label="Отвори: Подезична връзка">
+        <img src="867617111_122113139481505957_6116685610522042437_n.jpg" width="1536" height="1024" loading="lazy" decoding="async" alt="Илюстрация на подезична връзка с три степени на подвижност на езика">
         <figcaption>Подезична връзка (езична юздичка)</figcaption>
       </button>
-      <button class="shot reveal" type="button" data-lightbox data-cap="Признаци за миофункционална терапия" aria-label="Отвори: миофункционална терапия">
-        <img src="assets/images/843658764_122102347767505957_2489216622927851931_n.jpg" width="1024" height="1536" loading="lazy" decoding="async" alt="Инфографика: признаци, че детето може да има нужда от миофункционална терапия">
+      <button class="shot reveal" type="button" data-lightbox aria-label="Отвори: Миофункционална терапия">
+        <img src="843658764_122102347767505957_2489216622927851931_n.jpg" width="1024" height="1536" loading="lazy" decoding="async" alt="Инфографика: признаци, че детето може да има нужда от миофункционална терапия">
         <figcaption>Признаци за миофункционална терапия</figcaption>
       </button>
-      <button class="shot reveal" type="button" data-lightbox data-cap="Дишане с уста и нос" aria-label="Отвори: дишане с уста и нос">
-        <img src="assets/images/858161071_122109503469505957_2907817655272103636_n.jpg" width="1536" height="1024" loading="lazy" decoding="async" alt="Сравнение на дишане с уста и дишане с нос">
+      <button class="shot reveal" type="button" data-lightbox aria-label="Отвори: Дишане с уста и нос">
+        <img src="858161071_122109503469505957_2907817655272103636_n.jpg" width="1536" height="1024" loading="lazy" decoding="async" alt="Сравнение на дишане с уста и дишане с нос">
         <figcaption>Дишане с уста и нос</figcaption>
       </button>
-      <button class="shot reveal" type="button" data-lightbox data-cap="Езиково развитие и логопедична диагностика" aria-label="Отвори: езиково развитие">
-        <img src="assets/images/843167950_122101157637505957_7179445398443110430_n.jpg" width="1024" height="1536" loading="lazy" decoding="async" alt="Карта: логопедите диагностицират разстройство на езиковото развитие">
+      <button class="shot reveal" type="button" data-lightbox aria-label="Отвори: Езиково развитие">
+        <img src="843167950_122101157637505957_7179445398443110430_n.jpg" width="1024" height="1536" loading="lazy" decoding="async" alt="Карта: логопедите диагностицират разстройство на езиковото развитие">
         <figcaption>Езиково развитие и логопедична диагностика</figcaption>
       </button>
-      <button class="shot reveal" type="button" data-lightbox data-cap="Дипломи и сертификати в кабинета" aria-label="Отвори: дипломи и сертификати">
-        <img src="assets/images/sertifikati-kabinet.jpg" width="2048" height="1365" loading="lazy" decoding="async" alt="Стена в кабинета с рамкирани дипломи и сертификати">
-        <figcaption>Дипломи и сертификати в кабинета</figcaption>
-      </button>
-      <button class="shot reveal" type="button" data-lightbox data-cap="Сертификат – Детска невропсихология, Модул 6 (ноември 2026 г.)" aria-label="Отвори: сертификат по невропсихология">
-        <img src="assets/images/sertifikat-nevropsihologia.jpg" width="1331" height="1182" loading="lazy" decoding="async" alt="Сертификат за обучение „Детска невропсихология“, Модул 6">
-        <figcaption>Сертификат – Детска невропсихология (ноември 2026 г.)</figcaption>
-      </button>
-    </div>
-  </div>
-</section>
-
-<!-- FAQ -->
-<section class="faq" id="vaprosi">
-  <div class="wave"><svg viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true"><path d="M0,36 C240,84 520,60 760,32 S1220,0 1440,44 V80 H0Z"/></svg></div>
-  <div class="wrap faq-grid">
-    <div>
-      <span class="eyebrow reveal">Въпроси</span>
-      <h2 class="reveal">Често задавани <em>въпроси</em></h2>
-      <p class="lead reveal">Не откривате отговор? Обадете се на <a href="tel:+359892064516"><b>0892 064 516</b></a> или пишете от формата по-долу.</p>
-    </div>
-    <div class="faq-list">
-      <div class="qa reveal"><button class="qa-q" type="button" aria-expanded="false"><span>За кого е подходящ кабинетът?</span><span class="pm" aria-hidden="true"></span></button><div class="qa-a"><div><p>Кабинетът работи с деца и с възрастни – логопедична диагностика, консултиране и индивидуална терапия.</p></div></div></div>
-      <div class="qa reveal"><button class="qa-q" type="button" aria-expanded="false"><span>Как мога да запиша час?</span><span class="pm" aria-hidden="true"></span></button><div class="qa-a"><div><p>Обадете се на 0892 064 516 или изпратете запитване от формата в раздел „Контакти“. Работното време е понеделник–петък 09:00–20:00 и събота 09:00–17:00.</p></div></div></div>
-      <div class="qa reveal"><button class="qa-q" type="button" aria-expanded="false"><span>Кога е подходящо да потърся логопед за детето си?</span><span class="pm" aria-hidden="true"></span></button><div class="qa-a"><div><p>Когато речта му се развива по-бавно от очакваното, произношението е неясно, детето трудно разбира или общува, или когато Вие самите имате притеснение. Виж „10 признака“ в раздела за родители. Те не са диагноза – оценката се прави от специалист.</p></div></div></div>
-      <div class="qa reveal"><button class="qa-q" type="button" aria-expanded="false"><span>Как протича работата?</span><span class="pm" aria-hidden="true"></span></button><div class="qa-a"><div><p>Започва с оценка. След нея се изготвя индивидуален план, а заниманията се провеждат чрез игри, упражнения и практически дейности. Родителите получават обратна връзка, а развитието се проследява периодично.</p></div></div></div>
-      <div class="qa reveal"><button class="qa-q" type="button" aria-expanded="false"><span>Гарантирани ли са резултатите?</span><span class="pm" aria-hidden="true"></span></button><div class="qa-a"><div><p>Не. Всеки случай е различен и резултатите зависят от много фактори. Кабинетът не обещава конкретен резултат или срок.</p></div></div></div>
-      <div class="qa reveal"><button class="qa-q" type="button" aria-expanded="false"><span>Колко струват услугите?</span><span class="pm" aria-hidden="true"></span></button><div class="qa-a"><div><p>Цените не са публикувани на сайта. За информация се обадете на 0892 064 516.</p></div></div></div>
-      <div class="qa reveal"><button class="qa-q" type="button" aria-expanded="false"><span>Къде се намира кабинетът?</span><span class="pm" aria-hidden="true"></span></button><div class="qa-a"><div><p>На ул. „Струма“ №4, гр. Гоце Делчев. В раздел „Контакти“ има карта и бутон за навигация.</p></div></div></div>
     </div>
   </div>
 </section>
 
 <!-- CONTACT -->
 <section class="contact" id="kontakti">
-  <div class="wave"><svg viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true"><path d="M0,40 C200,84 480,84 740,42 S1220,-2 1440,36 V80 H0Z"/></svg></div>
   <div class="wrap">
     <div class="sec-head">
       <span class="eyebrow reveal">Контакти</span>
-      <h2 class="reveal">Направете първата крачка към <em>по-доброто общуване.</em></h2>
+      <h2 class="reveal">Направете първата крачка към по-доброто общуване.</h2>
     </div>
     <div class="contact-grid">
       <div>
-        <p class="lead reveal" style="margin-bottom:0;color:var(--ivory)"><b>Логопедичен кабинет – Зайде Велишав</b></p>
+        <p class="lead reveal" style="margin-bottom:0"><b>Логопедичен кабинет – Зайде Велишав</b></p>
         <ul class="info-list reveal">
           <li><span class="ico"><svg class="i"><use href="#i-pin"/></svg></span><div><small>Адрес</small>ул. Струма №4,<br>Гоце Делчев, България.</div></li>
           <li><span class="ico"><svg class="i"><use href="#i-phone"/></svg></span><div><small>Записване на час</small><a class="big" href="tel:+359892064516">0892 064 516</a></div></li>
@@ -928,26 +704,26 @@ dialog.policy::backdrop{background:rgba(26,40,32,.6)}
           <li><span class="ico"><svg class="i"><use href="#i-clock"/></svg></span><div><small>Работно време</small>Пон – Пет: 09:00 – 20:00 ч.<br>Събота: 09:00 – 17:00 ч.<br>Неделя: почивен ден</div></li>
         </ul>
         <div class="cta-row reveal">
-          <a class="btn btn-light" href="tel:+359892064516"><svg class="i"><use href="#i-phone"/></svg>Обади се</a>
+          <a class="btn btn-primary" href="tel:+359892064516"><svg class="i"><use href="#i-phone"/></svg>Обади се</a>
           <a class="btn btn-soft" href="https://www.google.com/maps/dir/?api=1&destination=%D1%83%D0%BB.+%D0%A1%D1%82%D1%80%D1%83%D0%BC%D0%B0+4%2C+%D0%93%D0%BE%D1%86%D0%B5+%D0%94%D0%B5%D0%BB%D1%87%D0%B5%D0%B2%2C+%D0%91%D1%8A%D0%BB%D0%B3%D0%B0%D1%80%D0%B8%D1%8F" target="_blank" rel="noopener"><svg class="i"><use href="#i-nav"/></svg>Навигация</a>
-          <a class="btn btn-blush" href="https://www.facebook.com/profile.php?id=61595178710905" target="_blank" rel="noopener" id="fb-link"><svg class="i"><use href="#i-fb"/></svg>Facebook</a>
+          <a class="btn btn-pink" href="https://www.facebook.com/profile.php?id=61595178710905" target="_blank" rel="noopener" id="fb-link"><svg class="i"><use href="#i-fb"/></svg>Facebook</a>
         </div>
         <div class="map reveal">
-          <div class="fallback"><p>Картата не може да се зареди.<br><a href="https://www.google.com/maps/search/?api=1&query=%D1%83%D0%BB.+%D0%A1%D1%82%D1%80%D1%83%D0%BC%D0%B0+4%2C+%D0%93%D0%BE%D1%86%D0%B5+%D0%94%D0%B5%D0%BB%D1%87%D0%B5%D0%B2" target="_blank" rel="noopener"><b>Отвори в Google Maps</b></a></p></div>
+          <div class="fallback"><p>Картата не може да се зареди.<br><a href="https://www.google.com/maps/search/?api=1&query=%D1%83%D0%BB.+%D0%A1%D1%82%D1%80%D1%83%D0%BC%D0%B0+4%2C+%D0%93%D0%BE%D1%86%D0%B5+%D0%94%D0%B5%D0%BB%D1%87%D0%B5%D0%B2" target="_blank" rel="noopener">Отвори в Google Maps</a></p></div>
           <iframe title="Карта: ул. Струма №4, Гоце Делчев" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen src="https://www.google.com/maps?q=%D1%83%D0%BB.+%D0%A1%D1%82%D1%80%D1%83%D0%BC%D0%B0+4%2C+%D0%93%D0%BE%D1%86%D0%B5+%D0%94%D0%B5%D0%BB%D1%87%D0%B5%D0%B2%2C+%D0%91%D1%8A%D0%BB%D0%B3%D0%B0%D1%80%D0%B8%D1%8F&hl=bg&z=16&output=embed"></iframe>
         </div>
       </div>
 
       <div class="form-card reveal">
         <h3>Форма за запитване</h3>
-        <p class="form-note">Формата подготвя имейл до кабинета във Вашето имейл приложение. Запитването <b>не се изпраща автоматично</b> от сайта – изпратено е, едва когато натиснете „Изпрати“ във Вашата поща. За по-бързо се обадете на <a href="tel:+359892064516"><b>0892 064 516</b></a>.</p>
+        <p class="form-note">Формата подготвя имейл до кабинета във Вашето имейл приложение. Запитването <b>не се изпраща автоматично</b> от сайта – изпратено е, едва когато натиснете „Изпрати“ във Вашата поща. За по-бързо, обадете се на <a href="tel:+359892064516"><b>0892 064 516</b></a>.</p>
         <form id="inquiry" novalidate>
           <div class="field"><label for="f-name">Име</label><input type="text" id="f-name" name="name" autocomplete="name" required><div class="err-msg">Моля, въведете име.</div></div>
           <div class="field"><label for="f-contact">Телефон или имейл</label><input type="text" id="f-contact" name="contact" autocomplete="email" required><div class="err-msg">Моля, въведете телефон или имейл за връзка.</div></div>
           <div class="field"><label for="f-msg">Съобщение</label><textarea id="f-msg" name="message" required></textarea><div class="err-msg">Моля, напишете съобщение.</div></div>
           <label class="check"><input type="checkbox" id="f-consent" required><span>Съгласен/на съм данните ми да се използват за отговор на запитването. <button type="button" class="linkbtn" data-policy>Политика за поверителност</button></span></label>
           <div class="err-msg" id="consent-err" style="margin:-8px 0 12px">Моля, потвърдете съгласието.</div>
-          <button class="btn btn-primary" type="submit">Изпрати запитване <span class="arr" aria-hidden="true">→</span></button>
+          <button class="btn btn-primary" type="submit">Изпрати запитване</button>
           <div class="form-status" id="form-status" role="status" aria-live="polite"></div>
         </form>
       </div>
@@ -960,7 +736,7 @@ dialog.policy::backdrop{background:rgba(26,40,32,.6)}
   <div class="wrap">
     <div class="foot-grid">
       <div>
-        <div class="foot-brand"><svg aria-hidden="true"><use href="#logo"/></svg><b>Зайде Велишав</b></div>
+        <div class="foot-logo">Зайде Велишав</div>
         <p><b>Логопедичен кабинет</b> – логопедична диагностика, консултиране и индивидуална терапия за деца и възрастни в Гоце Делчев.</p>
         <p style="font-style:italic">Където думите намират своя глас.</p>
       </div>
@@ -981,7 +757,7 @@ dialog.policy::backdrop{background:rgba(26,40,32,.6)}
           <li>ул. Струма №4, Гоце Делчев</li>
           <li><a href="tel:+359892064516">0892 064 516</a></li>
           <li><a href="mailto:logoped_zaidevelishav@abv.bg">logoped_zaidevelishav@abv.bg</a></li>
-          <li><a href="https://www.facebook.com/profile.php?id=61595178710905" target="_blank" rel="noopener">Facebook</a></li>
+          <li><a href="https://www.facebook.com/profile.php?id=61595178710905" target="_blank" rel="noopener" id="fb-link-2">Facebook</a></li>
         </ul>
       </div>
     </div>
@@ -992,16 +768,12 @@ dialog.policy::backdrop{background:rgba(26,40,32,.6)}
   </div>
 </footer>
 
-<nav class="mbar" aria-label="Бърз контакт">
-  <a class="m1" href="tel:+359892064516"><svg class="i"><use href="#i-phone"/></svg>Обади се</a>
-  <a class="m2" href="#kontakti"><svg class="i"><use href="#i-clock"/></svg>Час</a>
-  <a class="m3" href="https://www.google.com/maps/dir/?api=1&destination=%D1%83%D0%BB.+%D0%A1%D1%82%D1%80%D1%83%D0%BC%D0%B0+4%2C+%D0%93%D0%BE%D1%86%D0%B5+%D0%94%D0%B5%D0%BB%D1%87%D0%B5%D0%B2%2C+%D0%91%D1%8A%D0%BB%D0%B3%D0%B0%D1%80%D0%B8%D1%8F" target="_blank" rel="noopener"><svg class="i"><use href="#i-nav"/></svg>Път</a>
-</nav>
-
+<a class="call-fab" href="tel:+359892064516" aria-label="Обади се на 0892 064 516"><svg class="i"><use href="#i-phone"/></svg>Обади се</a>
 <button class="to-top" id="to-top" type="button" aria-label="Нагоре"><svg class="i"><use href="#i-up"/></svg></button>
+
 <div id="frost" aria-hidden="true"></div>
 <canvas id="snow" aria-hidden="true"></canvas>
-<button class="snow-toggle" id="snow-toggle" type="button" aria-pressed="true" aria-label="Изключи зимната украса" title="Зимна украса"><svg class="i"><use href="#i-snow"/></svg></button>
+<button class="snow-toggle" id="snow-toggle" type="button" aria-pressed="true" aria-label="Изключи зимния ефект" title="Зимен ефект">❄</button>
 
 <div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Преглед на изображение" aria-hidden="true">
   <button class="x" type="button" aria-label="Затвори"><svg class="i"><use href="#i-x"/></svg></button>
@@ -1029,17 +801,20 @@ dialog.policy::backdrop{background:rgba(26,40,32,.6)}
 <script>
 (function(){
   'use strict';
-  var d=document;
-  d.documentElement.classList.add('js');
+  var d=document, root=d.documentElement;
+  root.classList.add('js');
+
+  /* ===== КОНФИГУРАЦИЯ ===== */
   var CONFIG={
     email:'logoped_zaidevelishav@abv.bg',
-    formEndpoint:'' // По избор: адрес на backend (POST JSON). Ако е празно – формата отваря имейл приложение.
+    facebookUrl:'https://www.facebook.com/profile.php?id=61595178710905',       // ПОСТАВЕТЕ тук точния адрес на Facebook страницата (напр. https://www.facebook.com/...)
+    formEndpoint:''       // По избор: адрес на backend (POST JSON). Ако е празно – формата отваря имейл приложение.
   };
+
   function $(s,c){return (c||d).querySelector(s)}
   function $$(s,c){return Array.prototype.slice.call((c||d).querySelectorAll(s))}
-  var reducedMq=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)');
-  var reduced=!!(reducedMq&&reducedMq.matches);
 
+  if(CONFIG.facebookUrl){['fb-link','fb-link-2'].forEach(function(id){var a=d.getElementById(id);if(a)a.href=CONFIG.facebookUrl;});}
   var y=d.getElementById('year'); if(y)y.textContent=new Date().getFullYear();
 
   /* Header / mobile menu */
@@ -1053,7 +828,7 @@ dialog.policy::backdrop{background:rgba(26,40,32,.6)}
   $$('a',menu).forEach(function(a){a.addEventListener('click',function(){setMenu(false)})});
   d.addEventListener('keydown',function(e){if(e.key==='Escape'&&menu.classList.contains('open')){setMenu(false);burger.focus();}});
   d.addEventListener('click',function(e){if(menu.classList.contains('open')&&!header.contains(e.target))setMenu(false)});
-  window.addEventListener('resize',function(){if(window.innerWidth>1020)setMenu(false)});
+  window.addEventListener('resize',function(){if(window.innerWidth>980)setMenu(false)});
 
   var ticking=false;
   function onScroll(){
@@ -1063,27 +838,26 @@ dialog.policy::backdrop{background:rgba(26,40,32,.6)}
   }
   window.addEventListener('scroll',function(){if(!ticking){ticking=true;requestAnimationFrame(onScroll)}},{passive:true});
   onScroll();
-  toTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:reduced?'auto':'smooth'})});
+  toTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'})});
 
   /* Active nav link */
   if('IntersectionObserver' in window){
     var links={};
     $$('.menu a[href^="#"]').forEach(function(a){links[a.getAttribute('href').slice(1)]=a});
-    var map={'kak-rabotim':'uslugi','obrazovatelen-tsentar':'za-roditeli','razvitie':'za-roditeli','vaprosi':'galeria'};
+    var secs=['nachalo','za-kabineta','uslugi','za-roditeli','galeria','kontakti'].map(function(id){return d.getElementById(id)}).filter(Boolean);
     var so=new IntersectionObserver(function(es){
       es.forEach(function(e){
         if(e.isIntersecting){
-          var id=links[e.target.id]?e.target.id:map[e.target.id];
           $$('.menu a').forEach(function(a){a.classList.remove('active')});
-          if(links[id])links[id].classList.add('active');
+          if(links[e.target.id])links[e.target.id].classList.add('active');
         }
       });
     },{rootMargin:'-45% 0px -50% 0px'});
-    $$('main section[id]').forEach(function(s){so.observe(s)});
+    secs.forEach(function(s){so.observe(s)});
   }
 
-  /* Reveal + image reveal */
-  var rev=$$('.reveal,.rv-img');
+  /* Reveal on scroll */
+  var rev=$$('.reveal');
   if('IntersectionObserver' in window){
     var ro=new IntersectionObserver(function(es){
       es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');ro.unobserve(e.target)}});
@@ -1098,72 +872,35 @@ dialog.policy::backdrop{background:rgba(26,40,32,.6)}
     if(img.complete&&img.naturalWidth===0&&img.getAttribute('src'))markMissing(img);
   });
 
-  /* Hero soft parallax */
-  if(!reduced){
-    var pl=$$('.hero .decor,.hero .blob.b2'),pt=false;
-    window.addEventListener('scroll',function(){
-      if(pt||window.scrollY>900)return;pt=true;
-      requestAnimationFrame(function(){var s=window.scrollY;pl.forEach(function(el,i){el.style.translate='0 '+(s*(.04+i*.02)).toFixed(1)+'px'});pt=false;});
-    },{passive:true});
-  }
-
-  /* Service cards */
-  $$('.svc-btn').forEach(function(b){
-    b.addEventListener('click',function(){
-      var open=b.getAttribute('aria-expanded')==='true';
-      b.setAttribute('aria-expanded',open?'false':'true');
-      var panel=d.getElementById(b.getAttribute('aria-controls'));
-      if(panel)panel.classList.toggle('open',!open);
-    });
-  });
-  /* Prefill contact message from service/CTA */
-  $$('[data-topic]').forEach(function(a){
-    a.addEventListener('click',function(){
-      var m=d.getElementById('f-msg');
-      if(m&&!m.value.trim())m.value='Здравейте, интересувам се от: '+a.getAttribute('data-topic')+'.';
-    });
-  });
-
-  /* Education tabs */
-  var tabs=$$('.tab'),cards=$$('.edu-card');
-  tabs.forEach(function(t){
-    t.addEventListener('click',function(){
-      var f=t.getAttribute('data-filter');
-      tabs.forEach(function(x){x.setAttribute('aria-selected',x===t?'true':'false')});
-      cards.forEach(function(c){
-        var show=f==='all'||(' '+c.getAttribute('data-cat')+' ').indexOf(' '+f+' ')>-1;
-        c.hidden=!show;
-      });
-    });
-  });
-
-  /* FAQ */
-  $$('.qa-q').forEach(function(q){
-    q.addEventListener('click',function(){
-      var box=q.parentNode,open=box.classList.toggle('open');
-      q.setAttribute('aria-expanded',open?'true':'false');
-    });
-  });
-
   /* Lightbox */
-  var lb=$('#lb'), lbImg=$('#lb-img'), lbCap=$('#lb-cap'), idx=0, lastFocus=null;
-  var triggers=$$('[data-lightbox]'), list=[];
-  triggers.forEach(function(t){
-    var im=$('img',t),src=im.getAttribute('src');
-    if(!list.some(function(x){return x.src===src}))list.push({src:src,alt:im.alt,cap:t.getAttribute('data-cap')||im.alt});
-  });
+  var lb=$('#lb'), lbImg=$('#lb-img'), lbCap=$('#lb-cap'), items=[], idx=0, lastFocus=null;
+  var triggers=$$('[data-lightbox]');
+  // Уникални изображения по src – за стрелките
+  var gallerySrc=[];
+  triggers.forEach(function(t){var im=$('img',t);if(im&&gallerySrc.indexOf(im.getAttribute('src'))<0)gallerySrc.push(im.getAttribute('src'));});
+  function capFor(src){
+    var t=triggers.filter(function(t){return $('img',t).getAttribute('src')===src})
+      .map(function(t){var f=$('figcaption',t);return f?f.textContent:$('img',t).alt})[0];
+    return t||'';
+  }
+  function altFor(src){var t=triggers.filter(function(t){return $('img',t).getAttribute('src')===src})[0];return t?$('img',t).alt:'';}
   function show(i){
-    idx=(i+list.length)%list.length;
-    var it=list[idx];lbImg.src=it.src;lbImg.alt=it.alt;lbCap.textContent=it.cap;
-    [idx-1,idx+1].forEach(function(k){var im=new Image();im.src=list[(k+list.length)%list.length].src;});
+    idx=(i+gallerySrc.length)%gallerySrc.length;
+    var src=gallerySrc[idx];
+    lbImg.src=src; lbImg.alt=altFor(src); lbCap.textContent=capFor(src);
+    // предзареждане на съседните
+    [idx-1,idx+1].forEach(function(k){var im=new Image();im.src=gallerySrc[(k+gallerySrc.length)%gallerySrc.length];});
   }
   function openLb(src,trigger){
     lastFocus=trigger||d.activeElement;
-    var k=0;list.forEach(function(x,n){if(x.src===src)k=n});
-    show(k);lb.classList.add('open');lb.setAttribute('aria-hidden','false');d.body.style.overflow='hidden';$('.x',lb).focus();
+    show(Math.max(0,gallerySrc.indexOf(src)));
+    lb.classList.add('open');lb.setAttribute('aria-hidden','false');
+    d.body.style.overflow='hidden';
+    $('.x',lb).focus();
   }
   function closeLb(){
-    lb.classList.remove('open');lb.setAttribute('aria-hidden','true');d.body.style.overflow='';
+    lb.classList.remove('open');lb.setAttribute('aria-hidden','true');
+    d.body.style.overflow='';
     if(lastFocus&&lastFocus.focus)lastFocus.focus();
   }
   triggers.forEach(function(t){t.addEventListener('click',function(){openLb($('img',t).getAttribute('src'),t)})});
@@ -1177,7 +914,7 @@ dialog.policy::backdrop{background:rgba(26,40,32,.6)}
     else if(e.key==='ArrowLeft')show(idx-1);
     else if(e.key==='ArrowRight')show(idx+1);
     else if(e.key==='Tab'){
-      var f=$$('button',lb),first=f[0],last=f[f.length-1];
+      var f=$$('button',lb);var first=f[0],last=f[f.length-1];
       if(e.shiftKey&&d.activeElement===first){e.preventDefault();last.focus()}
       else if(!e.shiftKey&&d.activeElement===last){e.preventDefault();first.focus()}
     }
@@ -1199,17 +936,21 @@ dialog.policy::backdrop{background:rgba(26,40,32,.6)}
 
   /* Contact form – честно поведение, без симулиране на изпращане */
   var form=$('#inquiry'), status=$('#form-status');
-  function setErr(id,bad){d.getElementById(id).closest('.field').classList.toggle('err',bad);}
+  function setErr(id,bad){var f=d.getElementById(id).closest('.field');f.classList.toggle('err',bad);}
   form.addEventListener('submit',function(e){
     e.preventDefault();
     var name=$('#f-name').value.trim(), contact=$('#f-contact').value.trim(), msg=$('#f-msg').value.trim(), ok=$('#f-consent').checked;
     setErr('f-name',!name);setErr('f-contact',!contact);setErr('f-msg',!msg);
     $('#consent-err').style.display=ok?'none':'block';
     if(!name||!contact||!msg||!ok){status.textContent='Моля, попълнете всички полета.';return;}
+
     if(CONFIG.formEndpoint){
       status.textContent='Изпращане…';
       fetch(CONFIG.formEndpoint,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({name:name,contact:contact,message:msg})})
-        .then(function(r){if(!r.ok)throw new Error('http '+r.status);status.textContent='Запитването е изпратено.';form.reset();})
+        .then(function(r){
+          if(!r.ok)throw new Error('http '+r.status);
+          status.textContent='Запитването е изпратено.';form.reset();
+        })
         .catch(function(){status.textContent='Изпращането не успя. Моля, обадете се на 0892 064 516 или пишете на '+CONFIG.email+'.';});
       return;
     }
@@ -1219,67 +960,88 @@ dialog.policy::backdrop{background:rgba(26,40,32,.6)}
     window.location.href='mailto:'+CONFIG.email+'?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body);
   });
   $$('input,textarea',form).forEach(function(el){el.addEventListener('input',function(){var f=el.closest('.field');if(f)f.classList.remove('err')})});
-
-  /* ===== ЗИМНА УКРАСА (сезонна, изключва се с бутона; основният дизайн не се променя) ===== */
+  /* Зимен ефект: снежинки, звездички, скреж, лампички (бутон ❄) */
   (function(){
     var cv=d.getElementById('snow'), btn=d.getElementById('snow-toggle'), lights=d.getElementById('lights');
     if(!cv||!cv.getContext){if(btn)btn.style.display='none';return;}
-    var ctx=cv.getContext('2d'),W=0,H=0,flakes=[],stars=[],on=!reduced,raf=0,t=0,dpr=Math.min(window.devicePixelRatio||1,2);
-    try{var saved=localStorage.getItem('winter');if(saved==='off')on=false;else if(saved==='on')on=true;}catch(e){}
-    var COLORS=['#f1dcae','#EBDAD5','#A8B9A0','#fff4d9'];
+    var reduced=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var ctx=cv.getContext('2d'), W=0,H=0,flakes=[],stars=[],on=!reduced,raf=0,dpr=Math.min(window.devicePixelRatio||1,2),t=0;
+    try{var saved=localStorage.getItem('snow');if(saved==='off')on=false;else if(saved==='on')on=true;}catch(e){}
+    var COLORS=['#ff8fa3','#ffd166','#7bd389','#8ecae6','#ffffff','#f4a6d7'];
     function size(){W=window.innerWidth;H=window.innerHeight;cv.width=W*dpr;cv.height=H*dpr;ctx.setTransform(dpr,0,0,dpr,0,0);}
     function make(init){
-      var big=Math.random()<.14,r=big?(4+Math.random()*3):(1.1+Math.random()*2);
-      return{x:Math.random()*W,y:init?Math.random()*H:-12,r:r,big:big,v:(big?.5:.35)+r*.07+Math.random()*.35,a:Math.random()*6.28,s:.4+Math.random()*.7,rot:Math.random()*6.28,rs:(Math.random()-.5)*.015};
+      var big=Math.random()<.28, r=big?(5+Math.random()*5):(1.6+Math.random()*2.6);
+      return{x:Math.random()*W,y:init?Math.random()*H:-20,r:r,big:big,v:(big?.7:.45)+r*.08+Math.random()*.5,a:Math.random()*6.28,s:.4+Math.random()*.8,rot:Math.random()*6.28,rs:(Math.random()-.5)*.02}
     }
     function build(){
-      size();var n=W<700?22:44;flakes=[];for(var i=0;i<n;i++)flakes.push(make(true));
-      var m=W<700?4:8;stars=[];for(var j=0;j<m;j++)stars.push({x:Math.random()*W,y:Math.random()*H,r:4+Math.random()*5,p:Math.random()*6.28,sp:.012+Math.random()*.02});
+      size();
+      var n=W<700?38:78;flakes=[];for(var i=0;i<n;i++)flakes.push(make(true));
+      var m=W<700?9:18;stars=[];for(var j=0;j<m;j++)stars.push({x:Math.random()*W,y:Math.random()*H,r:5+Math.random()*7,p:Math.random()*6.28,sp:.02+Math.random()*.03});
     }
     function crystal(x,y,r,rot){
       ctx.save();ctx.translate(x,y);ctx.rotate(rot);
-      ctx.strokeStyle='rgba(255,255,255,.95)';ctx.lineCap='round';ctx.shadowColor='rgba(48,72,59,.55)';ctx.shadowBlur=3;ctx.lineWidth=Math.max(1.1,r*.17);
-      for(var k=0;k<6;k++){ctx.rotate(Math.PI/3);ctx.beginPath();ctx.moveTo(0,0);ctx.lineTo(0,-r);ctx.moveTo(0,-r*.55);ctx.lineTo(r*.28,-r*.78);ctx.moveTo(0,-r*.55);ctx.lineTo(-r*.28,-r*.78);ctx.stroke();}
+      ctx.strokeStyle='rgba(255,255,255,.98)';ctx.lineCap='round';
+      ctx.shadowColor='rgba(70,140,210,.95)';ctx.shadowBlur=6;ctx.lineWidth=Math.max(1.3,r*.18);
+      for(var k=0;k<6;k++){
+        ctx.rotate(Math.PI/3);
+        ctx.beginPath();ctx.moveTo(0,0);ctx.lineTo(0,-r);
+        ctx.moveTo(0,-r*.55);ctx.lineTo(r*.3,-r*.8);
+        ctx.moveTo(0,-r*.55);ctx.lineTo(-r*.3,-r*.8);
+        ctx.stroke();
+      }
       ctx.restore();
     }
     function star(x,y,r,a){
-      ctx.save();ctx.translate(x,y);ctx.globalAlpha=a*.9;ctx.shadowColor='rgba(241,220,174,1)';ctx.shadowBlur=8;ctx.fillStyle='#fff8e4';
-      ctx.beginPath();for(var i=0;i<8;i++){var an=i*Math.PI/4,rr=(i%2?r*.2:r);ctx.lineTo(Math.cos(an)*rr,Math.sin(an)*rr);}
+      ctx.save();ctx.translate(x,y);ctx.globalAlpha=a;
+      ctx.shadowColor='rgba(90,160,230,1)';ctx.shadowBlur=10;ctx.fillStyle='#fff';
+      ctx.beginPath();
+      for(var i=0;i<8;i++){var ang=i*Math.PI/4,rr=(i%2?r*.22:r);ctx.lineTo(Math.cos(ang)*rr,Math.sin(ang)*rr);}
       ctx.closePath();ctx.fill();ctx.restore();
     }
     function tick(){
-      t++;ctx.clearRect(0,0,W,H);var wind=Math.sin(t*.004)*.25;
+      t+=1;ctx.clearRect(0,0,W,H);
+      var wind=Math.sin(t*.004)*.35;
       for(var i=0;i<flakes.length;i++){
-        var f=flakes[i];f.a+=.012*f.s;f.y+=f.v;f.x+=Math.sin(f.a)*.55+wind;f.rot+=f.rs;
-        if(f.y>H+14||f.x<-30||f.x>W+30){flakes[i]=make(false);continue;}
-        if(f.big)crystal(f.x,f.y,f.r,f.rot);
-        else{ctx.save();ctx.shadowColor='rgba(48,72,59,.5)';ctx.shadowBlur=3;ctx.beginPath();ctx.arc(f.x,f.y,f.r,0,6.283);ctx.fillStyle='rgba(255,255,255,.96)';ctx.fill();ctx.restore();}
+        var f=flakes[i];f.a+=.014*f.s;f.y+=f.v;f.x+=Math.sin(f.a)*.7+wind;f.rot+=f.rs;
+        if(f.y>H+20||f.x<-30||f.x>W+30){flakes[i]=make(false);continue;}
+        if(f.big){crystal(f.x,f.y,f.r,f.rot);}
+        else{
+          ctx.save();ctx.shadowColor='rgba(70,140,210,.9)';ctx.shadowBlur=5;
+          ctx.beginPath();ctx.arc(f.x,f.y,f.r,0,6.283);ctx.fillStyle='#fff';ctx.fill();ctx.restore();
+        }
       }
-      for(var j=0;j<stars.length;j++){var s=stars[j];s.p+=s.sp;var a=Math.max(0,Math.sin(s.p));if(a>.02)star(s.x,s.y,s.r*(.6+.4*a),a);if(Math.sin(s.p)<-.98){s.x=Math.random()*W;s.y=Math.random()*H;}}
+      for(var j=0;j<stars.length;j++){
+        var s=stars[j];s.p+=s.sp;var a=Math.max(0,Math.sin(s.p));
+        if(a>0.02)star(s.x,s.y,s.r*(.6+.4*a),a);
+        if(Math.sin(s.p)<-.98){s.x=Math.random()*W;s.y=Math.random()*H;}
+      }
       raf=requestAnimationFrame(tick);
     }
     function buildLights(){
       if(!lights)return;
-      var w=lights.clientWidth||window.innerWidth,seg=w<700?90:130,n=Math.ceil(w/seg),sag=20,path='',bulbs='',k=0;
+      var w=lights.clientWidth||window.innerWidth,seg=w<700?84:120,n=Math.ceil(w/seg),sag=24;
+      var path='',bulbs='',k=0;
       for(var i=0;i<n;i++){
         var x0=i*seg,x1=x0+seg,xm=(x0+x1)/2;
         path+='M'+x0+',2 Q'+xm+','+(2+sag*2)+' '+x1+',2 ';
-        [.25,.5,.75].forEach(function(tt){
-          var x=(1-tt)*(1-tt)*x0+2*tt*(1-tt)*xm+tt*tt*x1,yy=2+2*tt*(1-tt)*sag*2+6,c=COLORS[k%COLORS.length];
-          bulbs+='<circle class="bulb" cx="'+x.toFixed(1)+'" cy="'+yy.toFixed(1)+'" r="3.8" fill="'+c+'" style="filter:drop-shadow(0 0 4px '+c+');animation-delay:'+((k*.41)%3.2).toFixed(2)+'s"/>';k++;
+        [.2,.5,.8].forEach(function(tt){
+          var x=(1-tt)*(1-tt)*x0+2*tt*(1-tt)*xm+tt*tt*x1, y=2+2*tt*(1-tt)*sag*2+7;
+          var c=COLORS[k%COLORS.length];
+          bulbs+='<circle class="bulb" cx="'+x.toFixed(1)+'" cy="'+y.toFixed(1)+'" r="5" fill="'+c+'" style="filter:drop-shadow(0 0 5px '+c+');animation-delay:'+((k*.37)%2.4).toFixed(2)+'s"/>';
+          k++;
         });
       }
-      lights.innerHTML='<svg viewBox="0 0 '+w+' 44" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg"><path d="'+path+'" fill="none" stroke="rgba(48,72,59,.5)" stroke-width="1.2"/>'+bulbs+'</svg>';
+      lights.innerHTML='<svg viewBox="0 0 '+w+' 46" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg"><path d="'+path+'" fill="none" stroke="rgba(31,58,46,.55)" stroke-width="1.4"/>'+bulbs+'</svg>';
     }
     function start(){if(!raf){cv.style.display='block';raf=requestAnimationFrame(tick);}}
     function stop(){cancelAnimationFrame(raf);raf=0;ctx.clearRect(0,0,W,H);cv.style.display='none';}
     function apply(){
       d.body.classList.toggle('winter',on);
       btn.setAttribute('aria-pressed',on?'true':'false');
-      btn.setAttribute('aria-label',on?'Изключи зимната украса':'Включи зимната украса');
+      btn.setAttribute('aria-label',on?'Изключи зимния ефект':'Включи зимния ефект');
       if(on){buildLights();start();}else stop();
     }
-    btn.addEventListener('click',function(){on=!on;try{localStorage.setItem('winter',on?'on':'off')}catch(e){}apply();});
+    btn.addEventListener('click',function(){on=!on;try{localStorage.setItem('snow',on?'on':'off')}catch(e){}apply();});
     d.addEventListener('visibilitychange',function(){if(d.hidden){cancelAnimationFrame(raf);raf=0;}else if(on)start();});
     var rt;window.addEventListener('resize',function(){size();clearTimeout(rt);rt=setTimeout(function(){if(on)buildLights()},150);});
     build();apply();
