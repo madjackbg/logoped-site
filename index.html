@@ -357,32 +357,30 @@ dialog.policy::backdrop{background:rgba(18,32,25,.6)}
 .snow-toggle[aria-pressed="false"]{opacity:.6}
 @media (prefers-reduced-motion:reduce){#snow,.snow-toggle{display:none}}
 
-/* QUALIFICATIONS – сертификати в дизайна на основния сайт */
-.credentials-section{position:relative;overflow:hidden;background:var(--forest);color:var(--cream);padding:clamp(76px,9vw,120px) 0}
-.credentials-section::before{content:"";position:absolute;left:-150px;top:8%;width:420px;height:420px;border-radius:50%;background:rgba(168,190,157,.07);pointer-events:none}
-.credentials-section .dev-top{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(30px,5vw,76px);align-items:center;position:relative;z-index:1;margin-bottom:clamp(38px,6vw,64px)}
-.credentials-section .eyebrow{color:var(--green-300)}
-.credentials-section h2{color:var(--cream)}
-.credentials-section h2 em{color:var(--pink);font-style:italic}
-.credentials-section .lead{color:var(--green-200)}
-.credentials-section .small{font-size:.9rem;color:var(--green-300);margin-top:1rem}
-.credentials-section .zoomable{display:block;width:100%;position:relative;overflow:hidden;border:1px solid rgba(220,235,215,.22);border-radius:var(--radius);background:rgba(255,253,249,.07);box-shadow:0 24px 60px -28px rgba(0,0,0,.5);cursor:zoom-in;padding:0}
-.credentials-section .zoomable img{display:block;width:100%;height:auto;max-height:520px;object-fit:contain}
-.credentials-section .zoom-hint{position:absolute;right:14px;bottom:14px;display:inline-flex;align-items:center;gap:7px;padding:9px 13px;border-radius:30px;background:rgba(255,253,249,.94);color:var(--forest);font-size:.78rem;font-weight:700}
-.credentials-section .quals{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:17px;position:relative;z-index:1;align-items:stretch}
-.credentials-section .qual{min-width:0;padding:23px 23px;border-radius:var(--radius);background:rgba(255,253,249,.065);border:1px solid rgba(210,226,203,.18);transition:background .3s,transform .3s}
-.credentials-section .qual:hover{background:rgba(255,253,249,.11);transform:translateY(-4px)}
-.credentials-section .qual .qd{display:block;font-size:.7rem;font-weight:700;letter-spacing:.11em;text-transform:uppercase;color:var(--pink);margin-bottom:10px}
-.credentials-section .qual h3{color:var(--cream);font-size:1.28rem;line-height:1.2;margin-bottom:.45em}
-.credentials-section .qual p{margin:0;font-size:.91rem;line-height:1.6;color:var(--green-200)}
-.credentials-section .qual.hl{background:var(--pink);border-color:transparent}
-.credentials-section .qual.hl .qd{color:#684b50}
-.credentials-section .qual.hl h3{color:var(--forest)}
-.credentials-section .qual.hl p{color:#344b3d}
-.credentials-section .qual-fig{margin:0;grid-row:span 2;align-self:start}
-.credentials-section .qual-fig .cap{margin:11px 4px 0;font-size:.84rem;color:var(--green-300)}
-@media(max-width:980px){.credentials-section .dev-top{grid-template-columns:1fr}.credentials-section .quals{grid-template-columns:repeat(2,minmax(0,1fr))}.credentials-section .qual-fig{grid-row:auto}}
-@media(max-width:620px){.credentials-section .quals{grid-template-columns:1fr}.credentials-section .qual{padding:21px}.credentials-section .dev-top{gap:24px}}
+/* SONNET QUALIFICATION SECTION — original layout and card styling */
+.dev#razvitie{--ivory:var(--cream);--sage:var(--green-300);--forest:var(--ink);--blush:var(--pink-soft);--rose:var(--pink-deep);--sage-soft:var(--green-200);}
+.dev-top{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(30px,5vw,80px);align-items:center;position:relative;z-index:2;margin-bottom:clamp(40px,6vw,70px)}
+.dev .zoomable{background:rgba(250,248,242,.1);box-shadow:0 30px 60px -30px rgba(0,0,0,.6)}
+.dev .zoom-hint{background:rgba(255,253,249,.95)}
+.quals{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;position:relative;z-index:2;align-items:start}
+.qual{padding:24px 26px;border-radius:var(--radius);background:rgba(250,248,242,.07);border:1px solid rgba(220,229,215,.2);transition:background .35s,transform .45s var(--ease)}
+.qual:hover{background:rgba(250,248,242,.12);transform:translateY(-5px)}
+.qual .qd{display:inline-block;font-size:.7rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--blush);margin-bottom:10px}
+.qual h3{color:var(--ivory);font-size:1.4rem;margin-bottom:.35em}
+.qual p{margin:0;font-size:.92rem;line-height:1.55;color:var(--sage-soft)}
+.qual.hl{background:var(--blush);border-color:transparent}
+.qual.hl .qd{color:var(--rose)}
+.qual.hl h3{color:var(--forest)}
+.qual.hl p{color:var(--ink-soft)}
+.qual-fig{grid-row:span 2}
+.qual-fig .cap{margin:12px 4px 0;font-size:.85rem;color:var(--sage)}
+@media (max-width:980px){.quals{grid-template-columns:repeat(2,1fr)}.qual-fig{grid-row:auto}.dev-top{grid-template-columns:1fr}}
+@media (max-width:620px){.quals{grid-template-columns:1fr}}
+.dev#razvitie .qual{color:var(--green-200)}
+.dev#razvitie .qual p{color:var(--green-200)}
+.dev#razvitie .qual.hl p{color:var(--ink-soft)}
+.dev#razvitie .qual.hl h3{color:var(--ink)}
+.dev#razvitie .qual-fig .cap{color:var(--green-300)}
 
 </style>
 </head>
@@ -426,7 +424,6 @@ dialog.policy::backdrop{background:rgba(18,32,25,.6)}
         <li><a href="#za-kabineta">За кабинета</a></li>
         <li><a href="#uslugi">Услуги</a></li>
         <li><a href="#za-roditeli">За родители</a></li>
-        <li><a href="#razvitie">Квалификация</a></li>
         <li><a href="#galeria">Галерия</a></li>
         <li><a href="#kontakti">Контакти</a></li>
         <li class="menu-cta"><a href="#kontakti">Запази час</a></li>
@@ -643,9 +640,9 @@ dialog.policy::backdrop{background:rgba(18,32,25,.6)}
   </div>
 </section>
 
-<!-- QUALIFICATION AND PROFESSIONAL DEVELOPMENT -->
-<section class="dev credentials-section" id="razvitie">
-  
+<!-- PROFESSIONAL DEVELOPMENT -->
+<section class="dev" id="razvitie">
+  <div class="wave"><svg viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true"><path d="M0,30 C180,80 420,80 700,44 S1200,-4 1440,38 V80 H0Z"/></svg></div>
   <div class="wrap">
     <div class="dev-top">
       <div>
@@ -784,7 +781,6 @@ dialog.policy::backdrop{background:rgba(18,32,25,.6)}
           <li><a href="#za-kabineta">За кабинета</a></li>
           <li><a href="#uslugi">Услуги</a></li>
           <li><a href="#za-roditeli">За родители</a></li>
-          <li><a href="#razvitie">Квалификация</a></li>
           <li><a href="#galeria">Галерия</a></li>
           <li><a href="#kontakti">Контакти</a></li>
         </ul>
